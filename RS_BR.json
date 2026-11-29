@@ -1,113 +1,98 @@
 {
-  "end_date": "2026-11-28",
+  "end_date": "2026-11-29",
   "name": "Globo RBS TV POA",
   "provider": "mi.tv",
   "epg_list": [
     {
-      "desc": "",
-      "start_date": "2026-11-28T00:30:00-03:00",
-      "title": "Jungle Fight 157"
+      "desc": "O delegado adjunto do condado de Kern, Joe Deke Deacon, é enviado a Los Angeles para o que deveria ser uma rápida coleta de provas. Em vez disso, ele se envolve na busca por um assassino em série que está aterrorizando a cidade. À frente do caso, Jim Baxter, delegado do Departamento de Polícia de Los Angeles, impressionado com os instintos de Deke, designa o policial, extraoficialmente, para ajudá-lo.",
+      "start_date": "2026-11-29T00:20:00-03:00",
+      "title": "Os Pequenos Vestígios"
     },
     {
-      "desc": "Seleções femininas de futebol se enfrentam em amistosos internacionais pelo mundo.",
-      "start_date": "2026-11-28T01:25:00-03:00",
-      "title": "Japão x Brasil"
+      "desc": "A cobertura esportiva exibe as disputas de mais uma etapa do Campeonato Mundial de Fórmula 1. Pilotos e escuderias competem pelos pontos da temporada em um circuito oficial, com detalhes sobre as sessões de classificação e a realização da corrida.",
+      "start_date": "2026-11-29T02:20:00-03:00",
+      "title": "Fórmula 1"
     },
     {
-      "desc": "Bela, ginecologista e obstetra, perde a melhor amiga em acidente de carro e precisa enfrentar a dor do luto enquanto tenta cumprir a última promessa que lhe fez nos minutos finais de vida.",
-      "start_date": "2026-11-28T03:55:00-03:00",
-      "title": "Por Você"
+      "desc": "Depois de se envolver em uma falcatrua, o malandro Valdomiro vai morar em uma pensão no subúrbio carioca. Dona Jô, proprietária do local, acredita que o rapaz tem um bom coração e decide recebê-lo como hóspede.",
+      "start_date": "2026-11-29T03:25:00-03:00",
+      "title": "Vai que Cola"
     },
     {
-      "desc": "O capitão Sabertooth lidera um bando de piratas em alto-mar. A bordo de seu navio, estão o desajeitado Wally e o jovem Tiny. Em busca do reconhecimento de outros piratas, a dupla se aventura em uma longa e perigosa viagem atrás de um tesouro perdido.",
-      "start_date": "2026-11-28T04:25:00-03:00",
-      "title": "Aventura dos Sete Mares"
+      "desc": "Os assuntos mais importantes do Brasil e do mundo durante as primeiras horas da manhã. Voltado para o público que acorda cedo, o telejornal conta ainda com a participação de correspondentes internacionais.",
+      "start_date": "2026-11-29T04:00:00-03:00",
+      "title": "Hora 1"
     },
     {
-      "desc": "As principais notícias sobre o agronegócio, os índices do setor agrícola e informações sobre a vida no campo, além de reportagens especiais.",
-      "start_date": "2026-11-28T06:00:00-03:00",
-      "title": "Globo Rural"
+      "desc": "Acompanhe a celebração da santa missa em João Pessoa.",
+      "start_date": "2026-11-29T06:00:00-03:00",
+      "title": "Santa Missa"
     },
     {
-      "desc": "As principais notícias do Brasil para começar o final de semana bem-informado.",
-      "start_date": "2026-11-28T06:50:00-03:00",
-      "title": "Bom Dia Sábado"
-    },
-    {
-      "desc": "Informações e reportagens de grande interesse para empreendedores, pequenos e médios empresários.",
-      "start_date": "2026-11-28T07:50:00-03:00",
-      "title": "Pequenas Empresas & Grandes Negócios"
+      "desc": "O programa apresenta reportagens especiais sobre atualidades, saúde, ciência, natureza e muita aventura, com destinos exóticos do Brasil e do mundo.",
+      "start_date": "2026-11-29T06:40:00-03:00",
+      "title": "Globo Repórter"
     },
     {
       "desc": "Uma atração democrática, que aborda as diversas áreas da cultura gaúcha e apresenta quadros de turismo, gastronomia e informações do agronegócio.",
-      "start_date": "2026-11-28T08:30:00-03:00",
+      "start_date": "2026-11-29T07:30:00-03:00",
       "title": "Galpão Crioulo"
     },
     {
-      "desc": "A equipe do programa discute e comenta assuntos que são comuns a todas as famílias. O que está sendo falado na imprensa, o que se fala nas ruas e, é claro, dentro de casa.",
-      "start_date": "2026-11-28T09:00:00-03:00",
-      "title": "É de Casa"
+      "desc": "A revista eletrônica do setor automotivo apresenta as últimas notícias sobre automóveis, nacionais e importados, além de lançamentos, segredos, curiosidades, comparativos e testes.",
+      "start_date": "2026-11-29T08:00:00-03:00",
+      "title": "AutoEsporte"
     },
     {
-      "desc": "As últimas notícias, prestação de serviço, campanhas comunitárias e informações necessárias para o dia a dia dos gaúchos, como trânsito e previsão do tempo no estado.",
-      "start_date": "2026-11-28T11:45:00-03:00",
-      "title": "Jornal do Almoço"
+      "desc": "As principais notícias sobre o agronegócio, os índices do setor agrícola e informações sobre a vida no campo, além de reportagens especiais.",
+      "start_date": "2026-11-29T08:35:00-03:00",
+      "title": "Globo Rural"
     },
     {
-      "desc": "As últimas notícias dos principais eventos do mundo esportivo, com foco nos times do estado.",
-      "start_date": "2026-11-28T13:00:00-03:00",
-      "title": "Globo Esporte RS"
+      "desc": "Daniel abre a porteira de sua fazenda para receber grandes astros da música sertaneja. Juntos, eles relembram suas trajetórias, falam sobre suas inspirações e se deixam levar pelas modas de viola.",
+      "start_date": "2026-11-29T10:15:00-03:00",
+      "title": "Viver Sertanejo"
     },
     {
-      "desc": "As principais notícias do dia a dia e temas de interesse geral no Brasil e no mundo, além de reportagens e séries especiais.",
-      "start_date": "2026-11-28T13:25:00-03:00",
-      "title": "Jornal Hoje"
+      "desc": "Tudo o que rolou durante a semana nos esportes e os gols pelo mundo afora. Entrevistas, reportagens sobre ciência esportiva e personagens históricos também fazem parte da atração.",
+      "start_date": "2026-11-29T11:15:00-03:00",
+      "title": "Esporte Espetacular"
     },
     {
-      "desc": "De uma forma leve e divertida, muito entretenimento e informação a partir de personagens inspiradores em assuntos como cultura, bem-estar, lazer, música, viagem, gastronomia e sustentabilidade.",
-      "start_date": "2026-11-28T14:05:00-03:00",
-      "title": "Baita Sábado"
+      "desc": "O piloto rebelde Jake Pentecost e sua irmã distante lideram uma nova geração de guerreiros corajosos contra monstros de outro mundo que querem destruir a humanidade.",
+      "start_date": "2026-11-29T12:30:00-03:00",
+      "title": "Círculo de Fogo - A Revolta"
     },
     {
-      "desc": "Uma experiência que resgata o valor dos encontros. Porque existem momentos que não se medem pelo relógio, mas pelo estalo da lenha e pelo aroma da carne na brasa.",
-      "start_date": "2026-11-28T14:20:00-03:00",
-      "title": "Tempo Bueno"
+      "desc": "João Gomes, Bela Gil e Caio Ribeiro estão no júri do Show em Família, competição que busca a família mais musical do Brasil. As famílias Silva, de Caicó ? RN, Marriel, de Magé ? RJ, e Carneiro, de Fortaleza ? CE, disputam a preferência dos jurados e da plateia para continuar na disputa. Além de integrar o júri, João Gomes, acompanhado de sua esposa, Ary, conversa com Eliana sobre carreira na música, além da vida em família.",
+      "start_date": "2026-11-29T14:30:00-03:00",
+      "title": "Em Família com Eliana"
     },
     {
-      "desc": "Marcos Mion traz alegria ao programa de auditório com quadros animados, desafios inéditos e atrações musicais especiais.",
-      "start_date": "2026-11-28T14:35:00-03:00",
-      "title": "Caldeirão com Mion"
+      "desc": "Os principais acontecimentos do Brasileirão, com notícias de clubes e atletas antes das partidas.",
+      "start_date": "2026-11-29T15:30:00-03:00",
+      "title": "Bora Pro Jogo"
     },
     {
-      "desc": "Todas as emoções da principal competição de futebol masculino disputada entre clubes da América do Sul, e que garante ao campeão vaga no Mundial de Clubes da FIFA.",
-      "start_date": "2026-11-28T16:15:00-03:00",
-      "title": "Final: Palmeiras x Estudiantes"
+      "desc": "Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro.",
+      "start_date": "2026-11-29T15:45:00-03:00",
+      "title": "Vitória x Santos"
     },
     {
-      "desc": "Acompanhe os principais assuntos do dia, projetando também o que será manchete no dia seguinte. Falando sobre política, economia, consumo, serviço, esporte, polícia até comportamento e cultura.",
-      "start_date": "2026-11-28T19:35:00-03:00",
-      "title": "RBS Notícias"
+      "desc": "Todo final de semana, Luciano Huck oferece o melhor do entretenimento, com quadros divertidos e emocionantes, muita música, a presença marcante de famosos e matérias especiais pelo Brasil.",
+      "start_date": "2026-11-29T18:10:00-03:00",
+      "title": "Domingão com Huck"
     },
     {
-      "desc": "Bela, ginecologista e obstetra, perde a melhor amiga em acidente de carro e precisa enfrentar a dor do luto enquanto tenta cumprir a última promessa que lhe fez nos minutos finais de vida.",
-      "start_date": "2026-11-28T20:00:00-03:00",
-      "title": "Por Você"
+      "desc": "Em forma de revista eletrônica, o programa mistura jornalismo, denúncia, esporte, humor, dramaturgia, música e ciência.",
+      "start_date": "2026-11-29T20:30:00-03:00",
+      "title": "Fantástico"
     },
     {
-      "desc": "As principais notícias do Brasil e do mundo, tendo sempre em pauta atualidades, matérias de denúncia e investigação. O telejornal aborda política, economia, jornalismo internacional, esporte e a tradicional previsão do tempo.",
-      "start_date": "2026-11-28T20:30:00-03:00",
-      "title": "Jornal Nacional"
-    },
-    {
-      "desc": "Após ser demitida, Adriana tem sua casa destruída por uma enchente que também leva seu marido. Ainda sem entender como seguir, ela vai parar em um abrigo. Lá, Adriana cruza pela primeira vez com o caminho de Pedro.",
-      "start_date": "2026-11-28T21:30:00-03:00",
-      "title": "Quem Ama Cuida"
-    },
-    {
-      "desc": "O \"Altas Horas\" celebra a trajetória de Ana Carolina em encontro musical com Luísa Sonza, Vanessa da Mata, Maria Gadú e convidados. Ana Carolina é recebida para uma edição especial dedicada aos seus 25 anos na música. Ao lado dos amigos, parceiros e artistas de diferentes gerações que têm nela uma referência, a cantora revisita momentos de sua trajetória, compartilha histórias dos bastidores e apresenta sucessos que marcaram sua carreira.",
-      "start_date": "2026-11-28T22:40:00-03:00",
-      "title": "Altas Horas"
+      "desc": "A rotina de quem trabalha em duas rodas. Motoboys, entregadores, motociclistas de aplicativo, profissionais essenciais na rotina das cidades para o funcionamento de restaurantes, bares, comércio e delivery.",
+      "start_date": "2026-11-29T23:35:00-03:00",
+      "title": "Além da Entrega"
     }
   ],
-  "start_date": "2026-11-28"
+  "start_date": "2026-11-29"
 }

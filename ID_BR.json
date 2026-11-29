@@ -1,122 +1,22 @@
 {
-  "end_date": "2026-11-30",
+  "end_date": "2026-12-01",
   "name": "Discovery ID",
   "provider": "tvinside.com.br",
   "epg_list": [
     {
       "desc": "",
-      "start_date": "2026-11-28T00:36:00-03:00",
-      "title": "Assassinos do Apocalipse - Lory Daybell"
+      "start_date": "2026-11-29T00:00:00-03:00",
+      "title": "Além da Aparência Especial - Jussie Smollett"
     },
     {
       "desc": "",
-      "start_date": "2026-11-28T02:45:00-03:00",
-      "title": "Ligadas por um Serial Killer"
+      "start_date": "2026-11-29T00:48:00-03:00",
+      "title": "Mistério ID - O Caso Heather Elvis"
     },
     {
       "desc": "",
-      "start_date": "2026-11-28T04:48:00-03:00",
-      "title": "Sinais de um Psicopata"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-28T05:12:00-03:00",
-      "title": "Sinais de um Psicopata"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-28T06:27:00-03:00",
-      "title": "Detetive Americano com Joe Kenda"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-28T07:11:00-03:00",
-      "title": "Férias Mortais"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-28T07:55:00-03:00",
-      "title": "Letalmente Loira"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-28T08:39:00-03:00",
-      "title": "Rivalidades Fatais"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-28T09:23:00-03:00",
-      "title": "Garotas Malvadas"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-28T10:07:00-03:00",
-      "title": "Inferno em Ozarks"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-28T10:51:00-03:00",
-      "title": "Príncipe Andrew, Maxwell e Epstein - O Escândalo Sexual"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-28T11:35:00-03:00",
-      "title": "Lobo em Pele de Cordeiro"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-28T13:47:00-03:00",
-      "title": "Vivendo com o Inimigo"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-28T15:59:00-03:00",
-      "title": "Assassinos do Apocalipse - Lory Daybell"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-28T18:08:00-03:00",
-      "title": "Ligadas por um Serial Killer"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-28T20:12:00-03:00",
-      "title": "Segredos Bem Casados"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-28T20:56:00-03:00",
-      "title": "Amores Tóxicos"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-28T21:40:00-03:00",
-      "title": "Sob Efeito do Amor"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-28T22:24:00-03:00",
-      "title": "Casados com o Inimigo"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-28T23:08:00-03:00",
-      "title": "Encontros Infernais"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-28T23:52:00-03:00",
-      "title": "Como Não Matar Seu Amor"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-29T00:36:00-03:00",
-      "title": "Assassinos do Apocalipse - Lory Daybell"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-29T02:45:00-03:00",
-      "title": "Ligadas por um Serial Killer"
+      "start_date": "2026-11-29T02:16:00-03:00",
+      "title": "Confissões de Assassinos - Verdades Perturbadoras"
     },
     {
       "desc": "",
@@ -125,94 +25,164 @@
     },
     {
       "desc": "",
-      "start_date": "2026-11-29T05:12:00-03:00",
-      "title": "Sinais de um Psicopata"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-29T06:27:00-03:00",
+      "start_date": "2026-11-29T06:22:00-03:00",
       "title": "Detetive Americano com Joe Kenda"
     },
     {
       "desc": "",
-      "start_date": "2026-11-29T07:11:00-03:00",
-      "title": "Férias Mortais"
+      "start_date": "2026-11-29T07:06:00-03:00",
+      "title": "O Lado Sombrio de Hollywood"
     },
     {
       "desc": "",
-      "start_date": "2026-11-29T07:55:00-03:00",
+      "start_date": "2026-11-29T08:28:00-03:00",
+      "title": "O Mal na sua Essência: A História de Hadden Clark"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-11-29T09:11:00-03:00",
+      "title": "Além do Placar - Crimes do Esporte"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-11-29T09:55:00-03:00",
+      "title": "Playboy - Fama e Morte"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-11-29T10:38:00-03:00",
+      "title": "Hillsong - O Escândalo por Trás da Megaigreja"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-11-29T11:38:00-03:00",
+      "title": "Playboy - Fama e Morte"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-11-29T13:50:00-03:00",
+      "title": "People Magazine - Além da Notícia"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-11-29T16:02:00-03:00",
+      "title": "Mistério ID - O Caso Heather Elvis"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-11-29T17:28:00-03:00",
+      "title": "Confissões de Assassinos - Verdades Perturbadoras"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-11-29T21:04:00-03:00",
       "title": "Letalmente Loira"
     },
     {
       "desc": "",
-      "start_date": "2026-11-29T08:39:00-03:00",
+      "start_date": "2026-11-29T21:48:00-03:00",
       "title": "Rivalidades Fatais"
     },
     {
       "desc": "",
-      "start_date": "2026-11-29T09:23:00-03:00",
+      "start_date": "2026-11-29T22:32:00-03:00",
       "title": "Garotas Malvadas"
     },
     {
       "desc": "",
-      "start_date": "2026-11-29T10:07:00-03:00",
-      "title": "Inferno em Ozarks"
+      "start_date": "2026-11-29T23:16:00-03:00",
+      "title": "Crimes Sexuais em Fells Acres"
     },
     {
       "desc": "",
-      "start_date": "2026-11-29T10:51:00-03:00",
-      "title": "Príncipe Andrew, Maxwell e Epstein - O Escândalo Sexual"
+      "start_date": "2026-11-30T00:00:00-03:00",
+      "title": "Além da Aparência Especial - Jussie Smollett"
     },
     {
       "desc": "",
-      "start_date": "2026-11-29T11:35:00-03:00",
-      "title": "Lobo em Pele de Cordeiro"
+      "start_date": "2026-11-30T00:48:00-03:00",
+      "title": "Mistério ID - O Caso Heather Elvis"
     },
     {
       "desc": "",
-      "start_date": "2026-11-29T13:47:00-03:00",
-      "title": "Vivendo com o Inimigo"
+      "start_date": "2026-11-30T02:16:00-03:00",
+      "title": "Confissões de Assassinos - Verdades Perturbadoras"
     },
     {
       "desc": "",
-      "start_date": "2026-11-29T15:59:00-03:00",
-      "title": "Assassinos do Apocalipse - Lory Daybell"
+      "start_date": "2026-11-30T04:48:00-03:00",
+      "title": "Sinais de um Psicopata"
     },
     {
       "desc": "",
-      "start_date": "2026-11-29T18:08:00-03:00",
-      "title": "Ligadas por um Serial Killer"
+      "start_date": "2026-11-30T06:22:00-03:00",
+      "title": "Detetive Americano com Joe Kenda"
     },
     {
       "desc": "",
-      "start_date": "2026-11-29T20:12:00-03:00",
-      "title": "Segredos Bem Casados"
+      "start_date": "2026-11-30T07:06:00-03:00",
+      "title": "O Lado Sombrio de Hollywood"
     },
     {
       "desc": "",
-      "start_date": "2026-11-29T20:56:00-03:00",
-      "title": "Amores Tóxicos"
+      "start_date": "2026-11-30T08:28:00-03:00",
+      "title": "O Mal na sua Essência: A História de Hadden Clark"
     },
     {
       "desc": "",
-      "start_date": "2026-11-29T21:40:00-03:00",
-      "title": "Sob Efeito do Amor"
+      "start_date": "2026-11-30T09:11:00-03:00",
+      "title": "Além do Placar - Crimes do Esporte"
     },
     {
       "desc": "",
-      "start_date": "2026-11-29T22:24:00-03:00",
-      "title": "Casados com o Inimigo"
+      "start_date": "2026-11-30T09:55:00-03:00",
+      "title": "Playboy - Fama e Morte"
     },
     {
       "desc": "",
-      "start_date": "2026-11-29T23:08:00-03:00",
-      "title": "Encontros Infernais"
+      "start_date": "2026-11-30T10:38:00-03:00",
+      "title": "Hillsong - O Escândalo por Trás da Megaigreja"
     },
     {
       "desc": "",
-      "start_date": "2026-11-29T23:52:00-03:00",
-      "title": "Como Não Matar Seu Amor"
+      "start_date": "2026-11-30T11:38:00-03:00",
+      "title": "Playboy - Fama e Morte"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-11-30T13:50:00-03:00",
+      "title": "People Magazine - Além da Notícia"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-11-30T16:02:00-03:00",
+      "title": "Mistério ID - O Caso Heather Elvis"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-11-30T17:28:00-03:00",
+      "title": "Confissões de Assassinos - Verdades Perturbadoras"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-11-30T21:04:00-03:00",
+      "title": "Letalmente Loira"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-11-30T21:48:00-03:00",
+      "title": "Rivalidades Fatais"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-11-30T22:32:00-03:00",
+      "title": "Garotas Malvadas"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-11-30T23:16:00-03:00",
+      "title": "Crimes Sexuais em Fells Acres"
     }
   ],
-  "start_date": "2026-11-28"
+  "start_date": "2026-11-29"
 }

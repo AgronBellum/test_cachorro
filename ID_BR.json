@@ -1,188 +1,238 @@
 {
-  "end_date": "2026-12-01",
+  "end_date": "2026-12-02",
   "name": "Discovery ID",
   "provider": "tvinside.com.br",
   "epg_list": [
     {
       "desc": "",
-      "start_date": "2026-11-29T00:00:00-03:00",
-      "title": "Além da Aparência Especial - Jussie Smollett"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-29T00:48:00-03:00",
-      "title": "Mistério ID - O Caso Heather Elvis"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-29T02:16:00-03:00",
-      "title": "Confissões de Assassinos - Verdades Perturbadoras"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-29T04:48:00-03:00",
-      "title": "Sinais de um Psicopata"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-29T06:22:00-03:00",
-      "title": "Detetive Americano com Joe Kenda"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-29T07:06:00-03:00",
-      "title": "O Lado Sombrio de Hollywood"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-29T08:28:00-03:00",
-      "title": "O Mal na sua Essência: A História de Hadden Clark"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-29T09:11:00-03:00",
-      "title": "Além do Placar - Crimes do Esporte"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-29T09:55:00-03:00",
-      "title": "Playboy - Fama e Morte"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-29T10:38:00-03:00",
-      "title": "Hillsong - O Escândalo por Trás da Megaigreja"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-29T11:38:00-03:00",
-      "title": "Playboy - Fama e Morte"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-29T13:50:00-03:00",
-      "title": "People Magazine - Além da Notícia"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-29T16:02:00-03:00",
-      "title": "Mistério ID - O Caso Heather Elvis"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-29T17:28:00-03:00",
-      "title": "Confissões de Assassinos - Verdades Perturbadoras"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-29T21:04:00-03:00",
-      "title": "Letalmente Loira"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-29T21:48:00-03:00",
-      "title": "Rivalidades Fatais"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-29T22:32:00-03:00",
-      "title": "Garotas Malvadas"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-29T23:16:00-03:00",
-      "title": "Crimes Sexuais em Fells Acres"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-30T00:00:00-03:00",
-      "title": "Além da Aparência Especial - Jussie Smollett"
+      "start_date": "2026-11-30T00:04:00-03:00",
+      "title": "Desesperados pela Verdade"
     },
     {
       "desc": "",
       "start_date": "2026-11-30T00:48:00-03:00",
-      "title": "Mistério ID - O Caso Heather Elvis"
+      "title": "Seu Pior Pesadelo"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-11-30T01:32:00-03:00",
+      "title": "Mentiras Criminosas"
     },
     {
       "desc": "",
       "start_date": "2026-11-30T02:16:00-03:00",
-      "title": "Confissões de Assassinos - Verdades Perturbadoras"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-30T04:48:00-03:00",
-      "title": "Sinais de um Psicopata"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-30T06:22:00-03:00",
-      "title": "Detetive Americano com Joe Kenda"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-30T07:06:00-03:00",
-      "title": "O Lado Sombrio de Hollywood"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-30T08:28:00-03:00",
-      "title": "O Mal na sua Essência: A História de Hadden Clark"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-30T09:11:00-03:00",
-      "title": "Além do Placar - Crimes do Esporte"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-30T09:55:00-03:00",
-      "title": "Playboy - Fama e Morte"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-30T10:38:00-03:00",
-      "title": "Hillsong - O Escândalo por Trás da Megaigreja"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-30T11:38:00-03:00",
-      "title": "Playboy - Fama e Morte"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-11-30T13:50:00-03:00",
       "title": "People Magazine - Além da Notícia"
     },
     {
       "desc": "",
-      "start_date": "2026-11-30T16:02:00-03:00",
-      "title": "Mistério ID - O Caso Heather Elvis"
+      "start_date": "2026-11-30T03:00:00-03:00",
+      "title": "Assassinato de uma Sexta à Noite"
     },
     {
       "desc": "",
-      "start_date": "2026-11-30T17:28:00-03:00",
-      "title": "Confissões de Assassinos - Verdades Perturbadoras"
+      "start_date": "2026-11-30T03:44:00-03:00",
+      "title": "Ainda um Mistério"
     },
     {
       "desc": "",
-      "start_date": "2026-11-30T21:04:00-03:00",
-      "title": "Letalmente Loira"
+      "start_date": "2026-11-30T04:28:00-03:00",
+      "title": "Câmera Crime"
     },
     {
       "desc": "",
-      "start_date": "2026-11-30T21:48:00-03:00",
-      "title": "Rivalidades Fatais"
+      "start_date": "2026-11-30T05:12:00-03:00",
+      "title": "Sinais de um Psicopata"
     },
     {
       "desc": "",
-      "start_date": "2026-11-30T22:32:00-03:00",
+      "start_date": "2026-11-30T06:00:00-03:00",
+      "title": "Sinais de um Psicopata"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-11-30T06:24:00-03:00",
+      "title": "DNA Criminoso"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-11-30T07:52:00-03:00",
+      "title": "Vivendo com o Inimigo"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-11-30T09:20:00-03:00",
+      "title": "Vidas Destruídas"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-11-30T10:48:00-03:00",
+      "title": "Emboscada"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-11-30T12:16:00-03:00",
+      "title": "Diabólicos - A Face Oculta do Amor"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-11-30T13:44:00-03:00",
+      "title": "Casados com o Inimigo"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-11-30T15:56:00-03:00",
       "title": "Garotas Malvadas"
     },
     {
       "desc": "",
-      "start_date": "2026-11-30T23:16:00-03:00",
-      "title": "Crimes Sexuais em Fells Acres"
+      "start_date": "2026-11-30T18:08:00-03:00",
+      "title": "Olhos Da Lei"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-11-30T18:56:00-03:00",
+      "title": "Crimes que Viralizaram"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-11-30T20:24:00-03:00",
+      "title": "Impacto de um Crime"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-11-30T21:08:00-03:00",
+      "title": "Vivendo com o Inimigo - Criando um Assassino"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-11-30T21:52:00-03:00",
+      "title": "Corpos na Água"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-11-30T22:36:00-03:00",
+      "title": "Assassinato de uma Sexta à Noite"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-11-30T23:20:00-03:00",
+      "title": "Sinais de um Psicopata"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-01T00:04:00-03:00",
+      "title": "Desesperados pela Verdade"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-01T00:48:00-03:00",
+      "title": "Seu Pior Pesadelo"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-01T01:32:00-03:00",
+      "title": "Mentiras Criminosas"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-01T02:16:00-03:00",
+      "title": "People Magazine - Além da Notícia"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-01T03:00:00-03:00",
+      "title": "Assassinato de uma Sexta à Noite"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-01T03:44:00-03:00",
+      "title": "Ainda um Mistério"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-01T04:28:00-03:00",
+      "title": "Câmera Crime"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-01T05:12:00-03:00",
+      "title": "Sinais de um Psicopata"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-01T06:00:00-03:00",
+      "title": "Sinais de um Psicopata"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-01T06:24:00-03:00",
+      "title": "DNA Criminoso"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-01T07:52:00-03:00",
+      "title": "Vivendo com o Inimigo"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-01T09:20:00-03:00",
+      "title": "Vidas Destruídas"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-01T10:48:00-03:00",
+      "title": "Emboscada"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-01T12:16:00-03:00",
+      "title": "Diabólicos - A Face Oculta do Amor"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-01T13:44:00-03:00",
+      "title": "Casados com o Inimigo"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-01T15:56:00-03:00",
+      "title": "Garotas Malvadas"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-01T18:08:00-03:00",
+      "title": "Olhos Da Lei"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-01T18:56:00-03:00",
+      "title": "Crimes que Viralizaram"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-01T20:24:00-03:00",
+      "title": "Impacto de um Crime"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-01T21:08:00-03:00",
+      "title": "Vivendo com o Inimigo - Criando um Assassino"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-01T21:52:00-03:00",
+      "title": "Corpos na Água"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-01T22:36:00-03:00",
+      "title": "Assassinato de uma Sexta à Noite"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-01T23:20:00-03:00",
+      "title": "Sinais de um Psicopata"
     }
   ],
-  "start_date": "2026-11-29"
+  "start_date": "2026-11-30"
 }

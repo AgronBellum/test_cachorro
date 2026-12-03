@@ -3,7 +3,7 @@
     "total": 121,
     "success": 121,
     "categories": 8,
-    "date": "2026-11-10T01:02:28.459367Z",
+    "date": "2026-12-03T02:32:55.549332Z",
     "version": "EXTRACTOR_APP_V1"
   },
   "categorias": {
@@ -15,7 +15,7 @@
           "name": "Animal Planet",
           "categoryId": "documentarios",
           "categoryName": "Documentarios",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/063b1ab5d37c12ed5c23f0f0fd7900e4/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/564a7315f787995c23c8bf449ed3aab3/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -27,7 +27,7 @@
           "name": "Discovery Channel",
           "categoryId": "documentarios",
           "categoryName": "Documentarios",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/b3e65fec062475faaa12c3a2cdfc2c41/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/58f77d497ebbbe9cba53117149ec5f8c/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -39,7 +39,7 @@
           "name": "Discovery H&H",
           "categoryId": "documentarios",
           "categoryName": "Documentarios",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/4661a40a04a484a98711d5cbf91f0117/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/ec8950fea25dc4e8039fbecd5b9c318d/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -51,7 +51,7 @@
           "name": "Discovery ID",
           "categoryId": "documentarios",
           "categoryName": "Documentarios",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/0f42150559f5e84b66d163c549f9c2e2/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/22bc7d146ddf6b20a257b1fe3b78e3d3/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -63,7 +63,7 @@
           "name": "Discovery Science",
           "categoryId": "documentarios",
           "categoryName": "Documentarios",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/90722aadfc34372db7d1e063af5206bd/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/6a70b5945bc015f84fc8622fbc68be3d/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -75,7 +75,7 @@
           "name": "Discovery Theater",
           "categoryId": "documentarios",
           "categoryName": "Documentarios",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/9be7a9509ac8314a82cc59390f0172ae/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/982dc4dce9837042a1b50e90adee66f4/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -87,7 +87,7 @@
           "name": "Discovery Turbo",
           "categoryId": "documentarios",
           "categoryName": "Documentarios",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/7dc382c2d7d8dbbf4a458cf7d104dbac/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/c3566b5ce8093d880a9dbb06a45eaf6c/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -99,7 +99,7 @@
           "name": "Discovery World",
           "categoryId": "documentarios",
           "categoryName": "Documentarios",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/e22cd9d5941f735960b7a2636632e144/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/f930efe6536ae0a21a6701765355963d/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -111,7 +111,7 @@
           "name": "History",
           "categoryId": "documentarios",
           "categoryName": "Documentarios",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/f1062237e187e456ee3cfe1b849bdb8b/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/2df3d57abca572c8a502a487e3b944f8/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -123,7 +123,7 @@
           "name": "History 2",
           "categoryId": "documentarios",
           "categoryName": "Documentarios",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/6e7f44891bb291c4595f7538db27848b/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/dcd169166ce0374adff116a4ae4da37b/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -140,7 +140,7 @@
           "name": "AE",
           "categoryId": "filmes_series",
           "categoryName": "Filmes e Series",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/c7a5230c8989355cd4aa7678ae048810/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/c1eadc87cf6329028e2d31cb1c99c28f/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -152,7 +152,7 @@
           "name": "AMC",
           "categoryId": "filmes_series",
           "categoryName": "Filmes e Series",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/7ebb25f6382d2412f35afaa47f199c0a/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/b6e9d55915d53336bad62d2592c69980/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -164,7 +164,7 @@
           "name": "AXN",
           "categoryId": "filmes_series",
           "categoryName": "Filmes e Series",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/ad1920475b720d1e4292b9a5ee3431ae/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/bb93a5a7a64b5df99cd0482bc3afb8fd/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -176,7 +176,7 @@
           "name": "Adult Swim",
           "categoryId": "filmes_series",
           "categoryName": "Filmes e Series",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/29dc26864aa95846ad18175043eb57e1/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/8c4b4a4e1329407740137330321240a2/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -188,7 +188,7 @@
           "name": "Cinemax",
           "categoryId": "filmes_series",
           "categoryName": "Filmes e Series",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/d00abb6ca7455eeabdcf19d902b3e848/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/56386bb40912935207bcca09bc01d798/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -200,7 +200,7 @@
           "name": "GNT",
           "categoryId": "filmes_series",
           "categoryName": "Filmes e Series",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/6f1e759eb9344ed4d0bfc7f0309eecc5/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/9869e64b3935b17896c45c8f4edd181a/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -212,7 +212,7 @@
           "name": "HBO",
           "categoryId": "filmes_series",
           "categoryName": "Filmes e Series",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/b20bdb273c7838c3f28d272899189f53/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/41ac09065a9ca15c3fab2c0c49762bf6/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -224,7 +224,7 @@
           "name": "HBO 2",
           "categoryId": "filmes_series",
           "categoryName": "Filmes e Series",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/062bcc3fa5d800b2f681410e2ce916e1/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/0488c353623e5f28c95559f4b065c7b2/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -236,7 +236,7 @@
           "name": "HBO Family",
           "categoryId": "filmes_series",
           "categoryName": "Filmes e Series",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/f1a477491696b036bf4981abef0ba6b6/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/6b7972bb7145801160fe3500b14e70c8/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -248,7 +248,7 @@
           "name": "HBO Mundi",
           "categoryId": "filmes_series",
           "categoryName": "Filmes e Series",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/e57d12f0700473500335d4e32aa244c4/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/391e81ce28aaaf860f57a4d4e0772c1b/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -260,7 +260,7 @@
           "name": "HBO POP",
           "categoryId": "filmes_series",
           "categoryName": "Filmes e Series",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/60494bf7f7c39d3f8a6aeac68bcd8868/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/00c4b1c7b7529f3390bf9a0af4ab7db5/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -272,7 +272,7 @@
           "name": "HBO Plus",
           "categoryId": "filmes_series",
           "categoryName": "Filmes e Series",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/31625b30d51b0d631f72754b98caedc8/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/bd22c9c4e890a8924ae0ad39133d6412/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -284,7 +284,7 @@
           "name": "HBO Xtreme",
           "categoryId": "filmes_series",
           "categoryName": "Filmes e Series",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/7929c973705616b44721a14fcccec748/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/81667126498e71d7d853df42112780c6/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -296,7 +296,7 @@
           "name": "HGTV",
           "categoryId": "filmes_series",
           "categoryName": "Filmes e Series",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/166fde9d7f6f1ffa15cef412f1bf65f0/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/3386dce50d38af674ecc43290fda9c72/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -308,7 +308,7 @@
           "name": "Megapix",
           "categoryId": "filmes_series",
           "categoryName": "Filmes e Series",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/8a4fa1371374365c4295895e1d20e4e9/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/f39f066661ef25a6ea83c628c976b11e/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -320,7 +320,7 @@
           "name": "OFF",
           "categoryId": "filmes_series",
           "categoryName": "Filmes e Series",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/f985d5e0e6e4eaabbaeabe642a8321cd/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/1ab8f0cf6b75acb321df9e58cfc36c04/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -332,7 +332,7 @@
           "name": "Sony Channel",
           "categoryId": "filmes_series",
           "categoryName": "Filmes e Series",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/9ac534d2f8785b16f33a52bed84b3729/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/6d082e207f9627bd9ec8266a413a2e04/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -344,7 +344,7 @@
           "name": "Space",
           "categoryId": "filmes_series",
           "categoryName": "Filmes e Series",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/8d2f55e207772246eb3e55fa43fbc9c5/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/80968c7a8945104164c77b7aa9580c7f/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -356,7 +356,7 @@
           "name": "Star Channel",
           "categoryId": "filmes_series",
           "categoryName": "Filmes e Series",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/95d044a917cf875aab2d41780dcdf408/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/d7cf8c378f978116a2f93d3164a752f3/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -368,7 +368,7 @@
           "name": "Studio Universal",
           "categoryId": "filmes_series",
           "categoryName": "Filmes e Series",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/f5ca3163e384706d2cef425d7b8b6e62/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/008fce367343a031992adf108a7e2be3/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -380,7 +380,7 @@
           "name": "TCM",
           "categoryId": "filmes_series",
           "categoryName": "Filmes e Series",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/8e8e12fdfdb53b2d40837b95d2f51fd0/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/fbd3c84db912fb624b99438086b6077a/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -392,7 +392,7 @@
           "name": "TLC",
           "categoryId": "filmes_series",
           "categoryName": "Filmes e Series",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/35cd637789d4c158189c30c4ab63d856/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/18b111563a77d35539f4ed1fff4a6f64/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -404,7 +404,7 @@
           "name": "TNT",
           "categoryId": "filmes_series",
           "categoryName": "Filmes e Series",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/c3ba37731606c181544f4a72b02b2130/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/9a3f810bd4381949879d5f3d69c24168/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -416,7 +416,7 @@
           "name": "TNT Novelas",
           "categoryId": "filmes_series",
           "categoryName": "Filmes e Series",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/d8e965e993ddf85b080fa4a33ef2af0a/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/3c4a0491f8ccba4b45925349f0a301eb/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -428,7 +428,7 @@
           "name": "TNT Series",
           "categoryId": "filmes_series",
           "categoryName": "Filmes e Series",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/9061eaf15888a6bc697151e1fea84c0f/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/f8c5a0a5b3e17daab45c77094e19e8de/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -440,7 +440,7 @@
           "name": "Telecine Action",
           "categoryId": "filmes_series",
           "categoryName": "Filmes e Series",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/e2e6b1ca3fc810520d4ff923f3bb5ef9/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/66f3d885ad807cac6d6a757782ce6308/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -452,7 +452,7 @@
           "name": "Telecine Cult",
           "categoryId": "filmes_series",
           "categoryName": "Filmes e Series",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/b0979ac411ac2aa30e71147d28229112/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/e20d8fc9aae81953ae1bc6c256e7b5b9/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -464,7 +464,7 @@
           "name": "Telecine Fun",
           "categoryId": "filmes_series",
           "categoryName": "Filmes e Series",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/4a5352a2a8f79a02dc3f6de7ee69d0ef/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/7c34efa32ce69058a87e2b8c1629d45c/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -476,7 +476,7 @@
           "name": "Telecine Pipoca",
           "categoryId": "filmes_series",
           "categoryName": "Filmes e Series",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/aef88f6255b753dec141bcee1d54d13a/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/5494e2ddebc1441f2157ec7498fb7021/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -488,7 +488,7 @@
           "name": "Telecine Premium",
           "categoryId": "filmes_series",
           "categoryName": "Filmes e Series",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/06fb885f2dabc4f250f0f5186d9899e6/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/78a03d3f2fbfcadeae2819b4a2a9377e/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -500,7 +500,7 @@
           "name": "Telecine Touch",
           "categoryId": "filmes_series",
           "categoryName": "Filmes e Series",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/3668b3207e5a0a3554b32f51c486e190/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/889d095505c2a8aba450e19f16508b2e/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -512,7 +512,7 @@
           "name": "Universal",
           "categoryId": "filmes_series",
           "categoryName": "Filmes e Series",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/1f422eba505ecae1c39a08bc2d250d82/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/b4ae32ef2fc57a1a63d67e24e2366ae2/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -524,7 +524,7 @@
           "name": "Warnerchannel",
           "categoryId": "filmes_series",
           "categoryName": "Filmes e Series",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/3477ebb336b7a589828faa341176e6f3/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/b3ae41524fe420980e195feb276fecb7/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -541,7 +541,7 @@
           "name": "Aparecida",
           "categoryId": "aberta",
           "categoryName": "TV Aberta e Noticias",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/f6893a83bbf0da0415be948b5bce2d9a/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/7a921da0284b91f82aae45c7e6f92eba/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -553,7 +553,7 @@
           "name": "Band News",
           "categoryId": "aberta",
           "categoryName": "TV Aberta e Noticias",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/d0e3099496965027ab890307020c4b9a/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/1e9b9d7d0eb5e029b8a228d638f5f693/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -565,7 +565,7 @@
           "name": "Band RJ",
           "categoryId": "aberta",
           "categoryName": "TV Aberta e Noticias",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/6a8f6ff861f009a4f02cd72e7c86cd6a/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/00c609a2917b938b9593189de2cb0b6f/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -577,7 +577,7 @@
           "name": "Band SP",
           "categoryId": "aberta",
           "categoryName": "TV Aberta e Noticias",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/7e9d4e6ad4ef12a4e02d45ea9efc9a82/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/8fd5d5c7f76fcee0b7a41b652b4ba1d4/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -589,7 +589,7 @@
           "name": "CNN Brasil",
           "categoryId": "aberta",
           "categoryName": "TV Aberta e Noticias",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/0b88032eecd66aadd4a6a8614a0f58ac/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/a6609250917a1b59d5edecec2811be10/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -601,7 +601,7 @@
           "name": "Cancao Nova",
           "categoryId": "aberta",
           "categoryName": "TV Aberta e Noticias",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/eb6e451f51f838b92d02c51b8abb45ae/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/fcfdd8b5cb6c2d95c23e3879bd39a7bb/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -613,7 +613,7 @@
           "name": "Cultura",
           "categoryId": "aberta",
           "categoryName": "TV Aberta e Noticias",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/37062ac6d98a6f5b84ab4abe035c9e4c/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/955e66fd1ff1b9cdc913110f7253404c/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -625,7 +625,7 @@
           "name": "Globo AM",
           "categoryId": "aberta",
           "categoryName": "TV Aberta e Noticias",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/93406d50bf2f691bf11f9acbd3530ddb/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/fbc60884866db23a48245a14b0a33523/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -637,7 +637,7 @@
           "name": "Globo CE",
           "categoryId": "aberta",
           "categoryName": "TV Aberta e Noticias",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/bad8ac1f5426656ba996473112f56f23/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/5354c236ef5de79f13cc02bc668274dc/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -649,7 +649,7 @@
           "name": "Globo ES",
           "categoryId": "aberta",
           "categoryName": "TV Aberta e Noticias",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/71ddcae195866bb4a8d633f5d3e57c59/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/aaab7e9a4fe0db80fe8e8f88ce445c12/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -661,7 +661,7 @@
           "name": "Globo MG",
           "categoryId": "aberta",
           "categoryName": "TV Aberta e Noticias",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/b44494c56c5af860bfa2ed2e11e68a3a/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/1e6983b07ea1b16c2796248ef9cdfd7a/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -673,7 +673,7 @@
           "name": "Globo News",
           "categoryId": "aberta",
           "categoryName": "TV Aberta e Noticias",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/cca3c5badbae1a44494869f268d9416c/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/232bce6be913a4a237052e2dcac9972f/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -685,7 +685,7 @@
           "name": "Globo PB",
           "categoryId": "aberta",
           "categoryName": "TV Aberta e Noticias",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/f2797515a94678e3c8e2b2514e36c5e4/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/d5f11db945f65f820e2e8562cc090d19/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -697,7 +697,7 @@
           "name": "Globo PE",
           "categoryId": "aberta",
           "categoryName": "TV Aberta e Noticias",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/6b6a7bc53575d335bf477df8c0bfa50b/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/d805bd381a49ee62f455815314d9540d/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -709,7 +709,7 @@
           "name": "Globo RJ",
           "categoryId": "aberta",
           "categoryName": "TV Aberta e Noticias",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/dc1921fa22fbb61c8d322021e6d3ae22/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/9f65a65dbe5638bc26ddd6bb2fe9c1b6/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -721,7 +721,7 @@
           "name": "Globo RS",
           "categoryId": "aberta",
           "categoryName": "TV Aberta e Noticias",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/5305550d829461ea001614225ab5f697/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/096b02a304f86ca3055e9e5be5c24adb/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -733,7 +733,7 @@
           "name": "Globo SP",
           "categoryId": "aberta",
           "categoryName": "TV Aberta e Noticias",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/3126536bbf39fb0500434c5e73032c97/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/a9a54ad1d46d93d677ca583357de497f/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -745,7 +745,7 @@
           "name": "Globo Novelas",
           "categoryId": "aberta",
           "categoryName": "TV Aberta e Noticias",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/bc314dea32407436baa3bbf2eab3e64e/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/37edb96fc1b03020a2e15229cd599bf7/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -757,7 +757,7 @@
           "name": "MTV",
           "categoryId": "aberta",
           "categoryName": "TV Aberta e Noticias",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/852861103ff5267e2cf59e65e9719366/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/f9728442d08171d3c56cc3a318e6ecd3/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -769,7 +769,7 @@
           "name": "Multishow",
           "categoryId": "aberta",
           "categoryName": "TV Aberta e Noticias",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/a17d228a51cc7d2cb55af7add5c3b431/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/86092fb604a4d1da285b2983c3c5b0fb/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -781,7 +781,7 @@
           "name": "Record MG",
           "categoryId": "aberta",
           "categoryName": "TV Aberta e Noticias",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/cc616d647e06f73f7030876f5a748b11/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/521ea6d244b5c58fbb278375d1e566b6/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -793,7 +793,7 @@
           "name": "Record RJ",
           "categoryId": "aberta",
           "categoryName": "TV Aberta e Noticias",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/af1367a9ae086492ce09657c82bc7b31/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/e25656ddc61e4f2d960b53b4becf6658/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -805,7 +805,7 @@
           "name": "Record SP",
           "categoryId": "aberta",
           "categoryName": "TV Aberta e Noticias",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/b3b835dc4fd39f85fa63d27c90259542/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/de209afa921f6c0acac06eaadf38837c/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -817,7 +817,7 @@
           "name": "SBT RJ",
           "categoryId": "aberta",
           "categoryName": "TV Aberta e Noticias",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/6a34ca5cf9270c0adcd1eb746f8c498e/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/950bd82c1e79be57fb6465f5b1b11d9b/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -829,7 +829,7 @@
           "name": "SBT SP",
           "categoryId": "aberta",
           "categoryName": "TV Aberta e Noticias",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/408af2e33d9cb794f4dcaebe68418104/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/b4c8e8cef47f507ccf3395687cee62f3/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -846,7 +846,7 @@
           "name": "Band Sports",
           "categoryId": "esportes",
           "categoryName": "Esportes",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/0440aa5d7f782d6a370f2025c6c81bb1/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/162d5e3979f8a6f9a4fc3e618599fa6e/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -858,7 +858,7 @@
           "name": "CazeTV 1",
           "categoryId": "esportes",
           "categoryName": "Esportes",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/4abc5fd594f705074dd87e3b3b65d9c2/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/435094f0597416289f03f5608fda0f93/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -870,7 +870,7 @@
           "name": "CazeTV 2",
           "categoryId": "esportes",
           "categoryName": "Esportes",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/725ab74fec7d8190f9a675948e176775/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/a9a774b79c8ec14c2df382ce5a69bd76/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -882,7 +882,7 @@
           "name": "CazeTV 3",
           "categoryId": "esportes",
           "categoryName": "Esportes",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/f79c0ee31511d05c658fd7b1fe86f980/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/9c2878fd99db073e5a2d5dda73be3aaa/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -894,7 +894,7 @@
           "name": "Combate",
           "categoryId": "esportes",
           "categoryName": "Esportes",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/65aa47a5c735b0ad1f798d4527121a20/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/072c9facfbfc7efc59b0a25e9151b3ea/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -906,7 +906,7 @@
           "name": "Disney Plus 1",
           "categoryId": "esportes",
           "categoryName": "Esportes",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/b4de6720edabbb1049ec846b07aab941/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/85ba70569ba62b25e50198415231fe18/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -918,7 +918,7 @@
           "name": "Disney Plus 2",
           "categoryId": "esportes",
           "categoryName": "Esportes",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/f66ede35cad68c07f85bbfb3bc8cf65d/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/de98d5c77b66380402c524f03dcb354e/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -930,7 +930,7 @@
           "name": "Disney Plus 3",
           "categoryId": "esportes",
           "categoryName": "Esportes",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/60ffd9d9544489a0ead4d4ccf4384b14/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/d11cd0deacde3aaf4a823caf0976ea60/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -942,7 +942,7 @@
           "name": "Espn",
           "categoryId": "esportes",
           "categoryName": "Esportes",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/3cd2b3cffc06b214c097c3ae25e5fb57/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/edbd2552f44b778bec79b362c1975c5c/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -954,7 +954,7 @@
           "name": "Espn 2",
           "categoryId": "esportes",
           "categoryName": "Esportes",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/1bfc20944d09609d0d28ea02915cacb0/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/4c265724e6fb98bbc1bdd14c2c57e3c5/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -966,7 +966,7 @@
           "name": "Espn 3",
           "categoryId": "esportes",
           "categoryName": "Esportes",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/b821a60034b5e2e68f3e5b69a6ff7cfe/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/11c824defc868ac8af18679f7b89b69a/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -978,7 +978,7 @@
           "name": "Espn 4",
           "categoryId": "esportes",
           "categoryName": "Esportes",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/c8f32b2d98ea1dff86699ae69a901a07/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/dfa53a73aa0f663899cf5a65d3ecdda8/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -990,7 +990,7 @@
           "name": "Espn 5",
           "categoryId": "esportes",
           "categoryName": "Esportes",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/3f4cd346812f89b2ebbbb81f572d7b5f/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/b7cbcafaa6d72ca02851f9336a5d1389/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -1002,7 +1002,7 @@
           "name": "Espn 6",
           "categoryId": "esportes",
           "categoryName": "Esportes",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/571d35618c5e4984f3274b689164c4ae/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/8364a2ab52542dd6964902414903453f/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -1014,7 +1014,7 @@
           "name": "Max - 1",
           "categoryId": "esportes",
           "categoryName": "Esportes",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/b45e238793c71c633e3cd8c12ed8e395/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/d2431b9611b6176a402a395fc4929c3a/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -1026,7 +1026,7 @@
           "name": "Max - 2",
           "categoryId": "esportes",
           "categoryName": "Esportes",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/6765adee13a3dd9529150bbdd8b609c5/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/993471402b10ece6510f6544ed755da8/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -1038,7 +1038,7 @@
           "name": "Max - 3",
           "categoryId": "esportes",
           "categoryName": "Esportes",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/45ac7f8fe0ba90eeb53930640837531b/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/cf223306a92a799e56518772680c3b39/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -1050,7 +1050,7 @@
           "name": "Paramount Plus",
           "categoryId": "esportes",
           "categoryName": "Esportes",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/4b496cadf23ce99d1853b5775dd1a55f/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/171ce5fe24a2c54922a24f8cf9f5d7c2/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -1062,7 +1062,7 @@
           "name": "Paramount Plus 2",
           "categoryId": "esportes",
           "categoryName": "Esportes",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/a33c33584099ffb932d49af0664daf62/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/db524296f617696d0298f05d5a5ba73c/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -1074,7 +1074,7 @@
           "name": "Premiere 1",
           "categoryId": "esportes",
           "categoryName": "Esportes",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/b904106fb9068d0b097905e0ac72dd57/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/2ad5c32ae5ba9237338044febe73b257/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -1086,7 +1086,7 @@
           "name": "Premiere 2",
           "categoryId": "esportes",
           "categoryName": "Esportes",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/1dec63548cea4c7d76208e4c880b8aaa/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/3ba03d1487ccba356647038c0d5663e1/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -1098,7 +1098,7 @@
           "name": "Premiere 3",
           "categoryId": "esportes",
           "categoryName": "Esportes",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/31583852800be8ed67765b68143309a9/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/f0cd3298836bfc7bc2d4de669c44c1d3/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -1110,7 +1110,7 @@
           "name": "Premiere 4",
           "categoryId": "esportes",
           "categoryName": "Esportes",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/01f9e7d906c29834d4d57615c66142e0/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/e9d0302564f9cdcc15ff5f96ea36b5cb/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -1122,7 +1122,7 @@
           "name": "Premiere 5",
           "categoryId": "esportes",
           "categoryName": "Esportes",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/3a52ba0a5fad5a1a9c32d54ee49dbd5f/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/d59d9e73cafeb3a964ef01036233d769/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -1134,7 +1134,7 @@
           "name": "Premiere 6",
           "categoryId": "esportes",
           "categoryName": "Esportes",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/38f44dd53c8325b4bcd4166388b7b8c3/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/b5051ed704e0c0f7c5cb58205d741059/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -1146,7 +1146,7 @@
           "name": "Premiere 7",
           "categoryId": "esportes",
           "categoryName": "Esportes",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/1534ddd08281ec0fe2306c142c705e62/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/b5eca2d787d25feb4839cc8bc1c45310/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -1158,7 +1158,7 @@
           "name": "Premiere 8",
           "categoryId": "esportes",
           "categoryName": "Esportes",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/73122a4157813350d5d1df02a0092e2f/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/c51ffd82e8a4fe9695bf7c1f87d75051/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -1170,7 +1170,7 @@
           "name": "Prime Video",
           "categoryId": "esportes",
           "categoryName": "Esportes",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/3d7e54aeea1fadf55711c6ed895fb19e/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/a2ed09169a345476f8255fe9e8122663/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -1182,7 +1182,7 @@
           "name": "Prime Video 2",
           "categoryId": "esportes",
           "categoryName": "Esportes",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/9b50d57b44b1814a894839157bb8247c/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/d4ad12ee0703ac90989d021f4ff9a1b0/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -1194,7 +1194,7 @@
           "name": "Sportv",
           "categoryId": "esportes",
           "categoryName": "Esportes",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/d1d753003874e0e0e68acd8e1a8a5013/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/d621500cee31184452ac7380ff9e2ca5/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -1206,7 +1206,7 @@
           "name": "Sportv 2",
           "categoryId": "esportes",
           "categoryName": "Esportes",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/6700e1722dee5b12045bff2f1c06585a/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/ebc2404953a901207533de4655c29534/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -1218,7 +1218,7 @@
           "name": "Sportv 3",
           "categoryId": "esportes",
           "categoryName": "Esportes",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/5867df5645a1bf259fb2b875f6fcf688/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/4fdcbfbb5417a3092feda89de6bfe8cf/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -1230,7 +1230,7 @@
           "name": "Sportv 4",
           "categoryId": "esportes",
           "categoryName": "Esportes",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/62c985e0596a3e7a16688468d4eb5da2/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/83c2e987cffe6208cd51770efdd8d7de/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -1242,7 +1242,7 @@
           "name": "UFC Fight Pass",
           "categoryId": "esportes",
           "categoryName": "Esportes",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/e5d62747e1032ba553e3e3b2b9044a0f/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/20f1c54bb02d445f41c93986f282d20c/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -1254,7 +1254,7 @@
           "name": "XSports",
           "categoryId": "esportes",
           "categoryName": "Esportes",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/35611ddea6bacbf05d202110a283dd7f/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/cabbf668b2087d2e478330e899b2129f/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -1271,7 +1271,7 @@
           "name": "24H Chaves",
           "categoryId": "desenhos",
           "categoryName": "Desenhos e Infantil",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/ddcc4ebac5caff404724a4dc060e5e50/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/a7cabd7e305b0a4846dc7a090fb175cc/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -1283,7 +1283,7 @@
           "name": "24H Dragon Ball Z",
           "categoryId": "desenhos",
           "categoryName": "Desenhos e Infantil",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/bdf062994f7cfcbf72730a441735ab42/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/897530b159b3937f27eb3176c5a5d4b8/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -1295,7 +1295,7 @@
           "name": "24H Naruto Classico",
           "categoryId": "desenhos",
           "categoryName": "Desenhos e Infantil",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/e4d34b11ba1bc2fe1f52a19091aa3029/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/9671f36720408b028025c841fbae81d5/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -1307,7 +1307,7 @@
           "name": "24H Os Simpsons",
           "categoryId": "desenhos",
           "categoryName": "Desenhos e Infantil",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/6a9581e373e37daa6095af8297875db7/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/cd11d801851db9b77d2c100a965a57f8/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -1319,7 +1319,7 @@
           "name": "24H Todo Mundo Odeia o Cris",
           "categoryId": "desenhos",
           "categoryName": "Desenhos e Infantil",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/149fccce0c87f4cb4ecb7b4899101bf5/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/dd69f8d9a0ccda045d3e29e83fc414e6/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -1331,7 +1331,7 @@
           "name": "Cartoonito",
           "categoryId": "desenhos",
           "categoryName": "Desenhos e Infantil",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/380e86cf94cec6e2b50c2864e5ed5332/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/6658cfb6e8189afdb8fb46ffb0bc2a21/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -1343,7 +1343,7 @@
           "name": "Cartoon Network",
           "categoryId": "desenhos",
           "categoryName": "Desenhos e Infantil",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/11191a4b5a3bd84d7d395fe020482ee6/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/50dcf2a3729847b5eadc92d033789d8f/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -1355,7 +1355,7 @@
           "name": "Discovery Kids",
           "categoryId": "desenhos",
           "categoryName": "Desenhos e Infantil",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/8d16d961f9fec23b05bd0d33a1b60afa/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/da64d11368664be01d8ca45d43a409f1/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -1367,7 +1367,7 @@
           "name": "Gloob",
           "categoryId": "desenhos",
           "categoryName": "Desenhos e Infantil",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/8337578c9b5e87059393123003afe501/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/21bf2529dc5d9f0f5d602ed048e9632a/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -1384,7 +1384,7 @@
           "name": "Play Boy",
           "categoryId": "adulto",
           "categoryName": "Adulto",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/590fb28027d71baf2d63a56ad2427c01/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/9e4831fe0370e2af703df3155d6c28df/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -1396,7 +1396,7 @@
           "name": "Sexy Hot",
           "categoryId": "adulto",
           "categoryName": "Adulto",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/341c78b41ec6d9a258cdade0ba7acfe5/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/8006f2325eece3d74f59b3cca6cff8a0/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -1413,7 +1413,7 @@
           "name": "Food Network",
           "categoryId": "food",
           "categoryName": "Receitas e Culinaria",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/a2b3cb2097b76ce31799f6f3ee85e9c2/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/cbbf9e827623fe80991351c506baebe4/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -1425,7 +1425,7 @@
           "name": "Master chef",
           "categoryId": "food",
           "categoryName": "Receitas e Culinaria",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/ac88ed2fa7d6b3192c7080579dbfa8d1/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/286687e93a2cb094bd7e7d088564a395/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -1442,7 +1442,7 @@
           "name": "A Casa do Patrao - 1",
           "categoryId": "acasadopatrao",
           "categoryName": "A Casa do Patrao",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/6f02da0ab190e7eee2f94c7d226980d8/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/5a4b637c6338971612ee13b08fc546e2/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -1454,7 +1454,7 @@
           "name": "A Casa do Patrao - 2",
           "categoryId": "acasadopatrao",
           "categoryName": "A Casa do Patrao",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/677de694f9038554566797247fd479b6/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/a9f8f6f6acb8c64d900305dcb57d79b6/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -1466,7 +1466,7 @@
           "name": "A Casa do Patrao - 3",
           "categoryId": "acasadopatrao",
           "categoryName": "A Casa do Patrao",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/8524c14493279741b00cad76aa6b6e36/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/289ddabbd2b5300d1f29ece5b3f74fe1/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -1478,7 +1478,7 @@
           "name": "A Casa do Patrao - 4",
           "categoryId": "acasadopatrao",
           "categoryName": "A Casa do Patrao",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/00a98ba4b3d4495595bde8329e9940a4/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/5de85f8e3b33f355140ff88e2c5df915/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"
@@ -1490,7 +1490,7 @@
           "name": "A Casa do Patrao - 5",
           "categoryId": "acasadopatrao",
           "categoryName": "A Casa do Patrao",
-          "m3u8_url": "https://stream.mgfiles.lat/stream/4c3b956fcf7cf18727c23d8ff11b6d63/error.m3u8",
+          "m3u8_url": "https://stream.mgfiles.lat/stream/68eee182615a9951e5a4d027977afa61/error.m3u8",
           "headers": {
             "referer": "https://megafrixapi.com/",
             "origin": "https://megafrixapi.com"

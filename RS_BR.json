@@ -4,49 +4,54 @@
   "provider": "mi.tv",
   "epg_list": [
     {
-      "desc": "O telejornal cobre os fatos do dia e as últimas notícias da noite. Conta com a colaboração de colunistas em áreas como economia e cultura.",
-      "start_date": "2026-12-05T00:25:00-03:00",
-      "title": "Jornal da Globo"
+      "desc": "Desesperados para pagar as contas e corresponder às expectativas de seus amados, os amigos Willie, Joe e Albert arriscam tudo em um lance ousado para roubar o banco que desapareceu com o dinheiro deles.",
+      "start_date": "2026-12-05T00:30:00-03:00",
+      "title": "Despedida em Grande Estilo"
     },
     {
       "desc": "Entre o interior do Nordeste e a metrópole de São Paulo, dois mundos aparentemente distantes se conectam em uma história sobre amor. Rosenda é uma mulher que desafia o destino para tentar reconstruir a família e reencontrar o próprio caminho.",
-      "start_date": "2026-12-05T01:15:00-03:00",
+      "start_date": "2026-12-05T02:20:00-03:00",
       "title": "Lá na Minha Terra"
     },
     {
       "desc": "Bela, ginecologista e obstetra, perde a melhor amiga em acidente de carro e precisa enfrentar a dor do luto enquanto tenta cumprir a última promessa que lhe fez nos minutos finais de vida.",
-      "start_date": "2026-12-05T01:55:00-03:00",
+      "start_date": "2026-12-05T03:00:00-03:00",
       "title": "Por Você"
     },
     {
-      "desc": "Seleções femininas de futebol se enfrentam em amistosos internacionais pelo mundo.",
-      "start_date": "2026-12-05T02:40:00-03:00",
-      "title": "Japão x Brasil"
+      "desc": "Rita, Nina e Nelita são amigas desde muito jovens e sempre sonharam em ficar ricas. Depois de 50 anos jogando na loteria sem sucesso, finalmente elas ganham o suficiente para arrumar suas vidas e escondem o prêmio de seus maridos.",
+      "start_date": "2026-12-05T03:45:00-03:00",
+      "title": "Amigas de Sorte"
     },
     {
-      "desc": "Depois de se envolver em uma falcatrua, o malandro Valdomiro vai morar em uma pensão no subúrbio carioca. Dona Jô, proprietária do local, acredita que o rapaz tem um bom coração e decide recebê-lo como hóspede.",
-      "start_date": "2026-12-05T05:00:00-03:00",
-      "title": "Vai que Cola"
+      "desc": "Acompanhe a celebração da santa missa em João Pessoa.",
+      "start_date": "2026-12-05T05:45:00-03:00",
+      "title": "Santa Missa"
     },
     {
-      "desc": "As primeiras notícias locais das manhãs e repercussões sobre os fatos mais importantes do dia estão no programa, que traz ainda orientações de trânsito.",
+      "desc": "As principais notícias sobre o agronegócio, os índices do setor agrícola e informações sobre a vida no campo, além de reportagens especiais.",
       "start_date": "2026-12-05T06:00:00-03:00",
-      "title": "Bom Dia Rio Grande"
+      "title": "Globo Rural"
     },
     {
-      "desc": "A cobertura de notícias do Brasil e do mundo com comentários sobre política, economia, esportes e gastronomia.",
+      "desc": "As principais notícias do Brasil para começar o final de semana bem-informado.",
+      "start_date": "2026-12-05T06:50:00-03:00",
+      "title": "Bom Dia Sábado"
+    },
+    {
+      "desc": "Informações e reportagens de grande interesse para empreendedores, pequenos e médios empresários.",
+      "start_date": "2026-12-05T07:50:00-03:00",
+      "title": "Pequenas Empresas & Grandes Negócios"
+    },
+    {
+      "desc": "Uma atração democrática, que aborda as diversas áreas da cultura gaúcha e apresenta quadros de turismo, gastronomia e informações do agronegócio.",
       "start_date": "2026-12-05T08:30:00-03:00",
-      "title": "Bom Dia Brasil"
+      "title": "Galpão Crioulo"
     },
     {
-      "desc": "O programa é uma mistura de jornalismo, informação, humor e música. Com a participação de comentaristas, jornalistas e convidados especiais, os assuntos são abordados em um formato de bate-papo.",
-      "start_date": "2026-12-05T09:30:00-03:00",
-      "title": "Encontro com Patrícia Poeta"
-    },
-    {
-      "desc": "Com ótimo humor e dinamismo, Ana Maria Braga fala de culinária, artesanato, saúde, comportamento e muitos outros assuntos do dia a dia.",
-      "start_date": "2026-12-05T10:35:00-03:00",
-      "title": "Mais Você"
+      "desc": "A equipe do programa discute e comenta assuntos que são comuns a todas as famílias. O que está sendo falado na imprensa, o que se fala nas ruas e, é claro, dentro de casa.",
+      "start_date": "2026-12-05T09:00:00-03:00",
+      "title": "É de Casa"
     },
     {
       "desc": "As últimas notícias, prestação de serviço, campanhas comunitárias e informações necessárias para o dia a dia dos gaúchos, como trânsito e previsão do tempo no estado.",
@@ -64,24 +69,19 @@
       "title": "Jornal Hoje"
     },
     {
-      "desc": "Em Asa Branca, moradores vivem em função dos supostos milagres de Roque Santeiro, que teria morrido como mártir. O falso santo, porém, reaparece em carne e osso 17 anos depois, ameaçando o poder e a riqueza das autoridades locais.",
-      "start_date": "2026-12-05T14:45:00-03:00",
-      "title": "Roque Santeiro - Edição Especial"
+      "desc": "Acompanhe as emoções do maior torneio de futebol disputado entre comunidades por todo o Brasil.",
+      "start_date": "2026-12-05T14:10:00-03:00",
+      "title": "Final Feminina"
     },
     {
-      "desc": "Clóvis é um salafrário que acaba de ser descoberto após dar um golpe em um grupo de japoneses e está sendo perseguido pela polícia. Lohane é uma empreendedora do ramo alimentício que viu seus sonhos desabarem quando a prefeitura rebocou seu trailer de sanduíches por falta de alvará. Agora, os irmãos postiços precisam conviver novamente. Muito contrariado, Clóvis aprende a lidar com a espontaneidade excessiva da irmã, além de ensiná-la um truquezinho ou outro pra garantir a subsistência da dupla.",
-      "start_date": "2026-12-05T15:30:00-03:00",
-      "title": "Os Salafrários"
+      "desc": "Acompanhe as emoções do maior torneio de futebol disputado entre comunidades por todo o Brasil.",
+      "start_date": "2026-12-05T15:35:00-03:00",
+      "title": "Final Masculina"
     },
     {
-      "desc": "Maria da Paz é uma jovem humilde que vem de uma família de justiceiros profissionais e se apaixona por um membro do clã rival nos negócios, o advogado Amadeu. A violência e a sede por vingança das famílias travam este grande amor.",
-      "start_date": "2026-12-05T17:10:00-03:00",
-      "title": "Vale a Pena Ver de Novo - A Dona do Pedaço"
-    },
-    {
-      "desc": "Abandonada em um lixão pela madrasta, a menina Rita jura vingança. Já adulta, ela assume a identidade de Nina e volta para se vingar da megera, mas se vê dividida ao descobrir que o seu grande amor é filho da mulher que arruinou a sua vida.",
-      "start_date": "2026-12-05T17:50:00-03:00",
-      "title": "Vale a Pena Ver de Novo - Avenida Brasil"
+      "desc": "Marcos Mion traz alegria ao programa de auditório com quadros animados, desafios inéditos e atrações musicais especiais.",
+      "start_date": "2026-12-05T17:00:00-03:00",
+      "title": "Caldeirão com Mion"
     },
     {
       "desc": "Entre o interior do Nordeste e a metrópole de São Paulo, dois mundos aparentemente distantes se conectam em uma história sobre amor. Rosenda é uma mulher que desafia o destino para tentar reconstruir a família e reencontrar o próprio caminho.",
@@ -95,7 +95,7 @@
     },
     {
       "desc": "Bela, ginecologista e obstetra, perde a melhor amiga em acidente de carro e precisa enfrentar a dor do luto enquanto tenta cumprir a última promessa que lhe fez nos minutos finais de vida.",
-      "start_date": "2026-12-05T19:40:00-03:00",
+      "start_date": "2026-12-05T19:35:00-03:00",
       "title": "Por Você"
     },
     {
@@ -109,19 +109,9 @@
       "title": "Quem Ama Cuida"
     },
     {
-      "desc": "O programa apresenta reportagens especiais sobre atualidades, saúde, ciência, natureza e muita aventura, com destinos exóticos do Brasil e do mundo.",
+      "desc": "Serginho Groisman promove debates sobre temas relevantes com a participação da plateia, artistas e personalidades de diferentes áreas.",
       "start_date": "2026-12-05T22:40:00-03:00",
-      "title": "Globo Repórter"
-    },
-    {
-      "desc": "Uma prévia das eletrizantes corridas da Fórmula 1, com uma visão prática, técnica e acessível dos aspectos mais importantes da principal categoria do automobilismo mundial.",
-      "start_date": "2026-12-05T23:30:00-03:00",
-      "title": "Grid da Globo"
-    },
-    {
-      "desc": "Kevin passa o dia com Rebecca; Toby faz um grande gesto; os Big Three recebem seus boletins.",
-      "start_date": "2026-12-05T23:40:00-03:00",
-      "title": "This Is Us - Histórias de Família"
+      "title": "Altas Horas"
     }
   ],
   "start_date": "2026-12-05"

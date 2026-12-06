@@ -1,118 +1,83 @@
 {
-  "end_date": "2026-12-05",
+  "end_date": "2026-12-06",
   "name": "Globo RBS TV POA",
   "provider": "mi.tv",
   "epg_list": [
     {
-      "desc": "Desesperados para pagar as contas e corresponder às expectativas de seus amados, os amigos Willie, Joe e Albert arriscam tudo em um lance ousado para roubar o banco que desapareceu com o dinheiro deles.",
-      "start_date": "2026-12-05T00:30:00-03:00",
-      "title": "Despedida em Grande Estilo"
+      "desc": "Em 1947, o jovem banqueiro Andy Dufresne é condenado à prisão perpétua pelo assassinato de sua esposa e do amante dela. No entanto, apenas Andy sabe que não cometeu os crimes. Encarcerado em Shawshank, a penitenciária mais rigorosa do estado do Maine, ele faz amizade com Ellis Boyd \"Red\" Redding, um homem desiludido que está preso há 20 anos.",
+      "start_date": "2026-12-06T01:50:00-03:00",
+      "title": "Um Sonho de Liberdade"
     },
     {
-      "desc": "Entre o interior do Nordeste e a metrópole de São Paulo, dois mundos aparentemente distantes se conectam em uma história sobre amor. Rosenda é uma mulher que desafia o destino para tentar reconstruir a família e reencontrar o próprio caminho.",
-      "start_date": "2026-12-05T02:20:00-03:00",
-      "title": "Lá na Minha Terra"
-    },
-    {
-      "desc": "Bela, ginecologista e obstetra, perde a melhor amiga em acidente de carro e precisa enfrentar a dor do luto enquanto tenta cumprir a última promessa que lhe fez nos minutos finais de vida.",
-      "start_date": "2026-12-05T03:00:00-03:00",
-      "title": "Por Você"
-    },
-    {
-      "desc": "Rita, Nina e Nelita são amigas desde muito jovens e sempre sonharam em ficar ricas. Depois de 50 anos jogando na loteria sem sucesso, finalmente elas ganham o suficiente para arrumar suas vidas e escondem o prêmio de seus maridos.",
-      "start_date": "2026-12-05T03:45:00-03:00",
-      "title": "Amigas de Sorte"
+      "desc": "Os assuntos mais importantes do Brasil e do mundo durante as primeiras horas da manhã. Voltado para o público que acorda cedo, o telejornal conta ainda com a participação de correspondentes internacionais.",
+      "start_date": "2026-12-06T04:00:00-03:00",
+      "title": "Hora 1"
     },
     {
       "desc": "Acompanhe a celebração da santa missa em João Pessoa.",
-      "start_date": "2026-12-05T05:45:00-03:00",
+      "start_date": "2026-12-06T05:45:00-03:00",
       "title": "Santa Missa"
     },
     {
-      "desc": "As principais notícias sobre o agronegócio, os índices do setor agrícola e informações sobre a vida no campo, além de reportagens especiais.",
-      "start_date": "2026-12-05T06:00:00-03:00",
-      "title": "Globo Rural"
-    },
-    {
-      "desc": "As principais notícias do Brasil para começar o final de semana bem-informado.",
-      "start_date": "2026-12-05T06:50:00-03:00",
-      "title": "Bom Dia Sábado"
-    },
-    {
-      "desc": "Informações e reportagens de grande interesse para empreendedores, pequenos e médios empresários.",
-      "start_date": "2026-12-05T07:50:00-03:00",
-      "title": "Pequenas Empresas & Grandes Negócios"
+      "desc": "O programa apresenta reportagens especiais sobre atualidades, saúde, ciência, natureza e muita aventura, com destinos exóticos do Brasil e do mundo.",
+      "start_date": "2026-12-06T06:35:00-03:00",
+      "title": "Globo Repórter"
     },
     {
       "desc": "Uma atração democrática, que aborda as diversas áreas da cultura gaúcha e apresenta quadros de turismo, gastronomia e informações do agronegócio.",
-      "start_date": "2026-12-05T08:30:00-03:00",
+      "start_date": "2026-12-06T07:25:00-03:00",
       "title": "Galpão Crioulo"
     },
     {
-      "desc": "A equipe do programa discute e comenta assuntos que são comuns a todas as famílias. O que está sendo falado na imprensa, o que se fala nas ruas e, é claro, dentro de casa.",
-      "start_date": "2026-12-05T09:00:00-03:00",
-      "title": "É de Casa"
+      "desc": "A revista eletrônica do setor automotivo apresenta as últimas notícias sobre automóveis, nacionais e importados, além de lançamentos, segredos, curiosidades, comparativos e testes.",
+      "start_date": "2026-12-06T07:55:00-03:00",
+      "title": "AutoEsporte"
     },
     {
-      "desc": "As últimas notícias, prestação de serviço, campanhas comunitárias e informações necessárias para o dia a dia dos gaúchos, como trânsito e previsão do tempo no estado.",
-      "start_date": "2026-12-05T11:45:00-03:00",
-      "title": "Jornal do Almoço"
+      "desc": "As principais notícias sobre o agronegócio, os índices do setor agrícola e informações sobre a vida no campo, além de reportagens especiais.",
+      "start_date": "2026-12-06T08:30:00-03:00",
+      "title": "Globo Rural"
     },
     {
-      "desc": "As últimas notícias dos principais eventos do mundo esportivo, com foco nos times do estado.",
-      "start_date": "2026-12-05T13:00:00-03:00",
-      "title": "Globo Esporte RS"
+      "desc": "Todas as emoções da mais prestigiada competição de automobilismo do planeta, a Fórmula 1.",
+      "start_date": "2026-12-06T09:40:00-03:00",
+      "title": "GP de Abu Dhabi"
     },
     {
-      "desc": "As principais notícias do dia a dia e temas de interesse geral no Brasil e no mundo, além de reportagens e séries especiais.",
-      "start_date": "2026-12-05T13:25:00-03:00",
-      "title": "Jornal Hoje"
+      "desc": "Tudo o que rolou durante a semana nos esportes e os gols pelo mundo afora. Entrevistas, reportagens sobre ciência esportiva e personagens históricos também fazem parte da atração.",
+      "start_date": "2026-12-06T12:00:00-03:00",
+      "title": "Esporte Espetacular"
     },
     {
-      "desc": "Acompanhe as emoções do maior torneio de futebol disputado entre comunidades por todo o Brasil.",
-      "start_date": "2026-12-05T14:10:00-03:00",
-      "title": "Final Feminina"
+      "desc": "A brilhante e reclusa autora Loretta Sage escreve romances populares de aventura, cujas capas são estreladas pelo belo modelo Alan. Durante a turnê de promoção de seu novo livro, Loretta é raptada.",
+      "start_date": "2026-12-06T13:30:00-03:00",
+      "title": "Cidade Perdida"
     },
     {
-      "desc": "Acompanhe as emoções do maior torneio de futebol disputado entre comunidades por todo o Brasil.",
-      "start_date": "2026-12-05T15:35:00-03:00",
-      "title": "Final Masculina"
+      "desc": "Os principais acontecimentos do Brasileirão, com notícias de clubes e atletas antes das partidas.",
+      "start_date": "2026-12-06T15:15:00-03:00",
+      "title": "Bora Pro Jogo"
     },
     {
-      "desc": "Marcos Mion traz alegria ao programa de auditório com quadros animados, desafios inéditos e atrações musicais especiais.",
-      "start_date": "2026-12-05T17:00:00-03:00",
-      "title": "Caldeirão com Mion"
+      "desc": "Equipes de todo o território brasileiro se enfrentam no tradicional mata-mata de futebol masculino de olho na sonhada vaga para a Copa Libertadores da América.",
+      "start_date": "2026-12-06T15:45:00-03:00",
+      "title": "Final: Grêmio x Palmeiras"
     },
     {
-      "desc": "Entre o interior do Nordeste e a metrópole de São Paulo, dois mundos aparentemente distantes se conectam em uma história sobre amor. Rosenda é uma mulher que desafia o destino para tentar reconstruir a família e reencontrar o próprio caminho.",
-      "start_date": "2026-12-05T18:25:00-03:00",
-      "title": "Lá na Minha Terra"
+      "desc": "Todo final de semana, Luciano Huck oferece o melhor do entretenimento, com quadros divertidos e emocionantes, muita música, a presença marcante de famosos e matérias especiais pelo Brasil.",
+      "start_date": "2026-12-06T18:10:00-03:00",
+      "title": "Domingão com Huck"
     },
     {
-      "desc": "Acompanhe os principais assuntos do dia, projetando também o que será manchete no dia seguinte. Falando sobre política, economia, consumo, serviço, esporte, polícia até comportamento e cultura.",
-      "start_date": "2026-12-05T19:10:00-03:00",
-      "title": "RBS Notícias"
+      "desc": "Em forma de revista eletrônica, o programa mistura jornalismo, denúncia, esporte, humor, dramaturgia, música e ciência.",
+      "start_date": "2026-12-06T20:30:00-03:00",
+      "title": "Fantástico"
     },
     {
-      "desc": "Bela, ginecologista e obstetra, perde a melhor amiga em acidente de carro e precisa enfrentar a dor do luto enquanto tenta cumprir a última promessa que lhe fez nos minutos finais de vida.",
-      "start_date": "2026-12-05T19:35:00-03:00",
-      "title": "Por Você"
-    },
-    {
-      "desc": "As principais notícias do Brasil e do mundo, tendo sempre em pauta atualidades, matérias de denúncia e investigação. O telejornal aborda política, economia, jornalismo internacional, esporte e a tradicional previsão do tempo.",
-      "start_date": "2026-12-05T20:30:00-03:00",
-      "title": "Jornal Nacional"
-    },
-    {
-      "desc": "Após ser demitida, Adriana tem sua casa destruída por uma enchente que também leva seu marido. Ainda sem entender como seguir, ela vai parar em um abrigo. Lá, Adriana cruza pela primeira vez com o caminho de Pedro.",
-      "start_date": "2026-12-05T21:30:00-03:00",
-      "title": "Quem Ama Cuida"
-    },
-    {
-      "desc": "Serginho Groisman promove debates sobre temas relevantes com a participação da plateia, artistas e personalidades de diferentes áreas.",
-      "start_date": "2026-12-05T22:40:00-03:00",
-      "title": "Altas Horas"
+      "desc": "Uma aventura de escalada se transforma em um pesadelo quando uma mulher filma o assassinato de sua melhor amiga. Sem ter para onde ir, ela inicia uma subida perigosa em um paredão de montanha, enquanto o assassino e seus amigos a seguem de perto.",
+      "start_date": "2026-12-06T23:35:00-03:00",
+      "title": "Perseguição nas Alturas"
     }
   ],
-  "start_date": "2026-12-05"
+  "start_date": "2026-12-06"
 }

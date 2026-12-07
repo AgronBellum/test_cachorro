@@ -1,131 +1,46 @@
 {
-  "end_date": "2026-12-08",
+  "end_date": "2026-12-09",
   "name": "Discovery ID",
   "provider": "tvinside.com.br",
   "epg_list": [
     {
       "desc": "",
-      "start_date": "2026-12-06T00:03:00-03:00",
-      "title": "Crimes e Mentiras - Ted Bundy"
+      "start_date": "2026-12-07T00:05:00-03:00",
+      "title": "Desesperados pela Verdade"
     },
     {
       "desc": "",
-      "start_date": "2026-12-06T00:43:00-03:00",
-      "title": "O Assassinato nas Montanhas Rochosas"
+      "start_date": "2026-12-07T00:49:00-03:00",
+      "title": "Seu Pior Pesadelo"
     },
     {
       "desc": "",
-      "start_date": "2026-12-06T02:58:00-03:00",
-      "title": "Famílias Psicopatas"
+      "start_date": "2026-12-07T01:33:00-03:00",
+      "title": "Mentiras Criminosas"
     },
     {
       "desc": "",
-      "start_date": "2026-12-06T04:48:00-03:00",
-      "title": "Sinais de um Psicopata"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-06T05:13:00-03:00",
-      "title": "Sinais de um Psicopata"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-06T06:22:00-03:00",
-      "title": "Detetive Americano com Joe Kenda"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-06T07:06:00-03:00",
-      "title": "O Lado Sombrio de Hollywood"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-06T08:28:00-03:00",
-      "title": "O Mal na sua Essência: A História de Hadden Clark"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-06T09:10:00-03:00",
-      "title": "Além do Placar - Crimes do Esporte"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-06T09:53:00-03:00",
-      "title": "Playboy - Fama e Morte"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-06T10:36:00-03:00",
-      "title": "Hillsong - O Escândalo por Trás da Megaigreja"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-06T11:18:00-03:00",
-      "title": "Playboy - Fama e Morte"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-06T13:30:00-03:00",
+      "start_date": "2026-12-07T02:17:00-03:00",
       "title": "People Magazine - Além da Notícia"
     },
     {
       "desc": "",
-      "start_date": "2026-12-06T15:44:00-03:00",
-      "title": "O Assassinato nas Montanhas Rochosas"
+      "start_date": "2026-12-07T03:01:00-03:00",
+      "title": "Assassinato de uma Sexta à Noite"
     },
     {
       "desc": "",
-      "start_date": "2026-12-06T17:59:00-03:00",
-      "title": "Famílias Psicopatas"
+      "start_date": "2026-12-07T03:45:00-03:00",
+      "title": "Ainda um Mistério"
     },
     {
       "desc": "",
-      "start_date": "2026-12-06T20:14:00-03:00",
-      "title": "Férias Mortais"
+      "start_date": "2026-12-07T04:29:00-03:00",
+      "title": "Câmera Crime"
     },
     {
       "desc": "",
-      "start_date": "2026-12-06T20:59:00-03:00",
-      "title": "Letalmente Loira"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-06T21:43:00-03:00",
-      "title": "Rivalidades Fatais"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-06T22:27:00-03:00",
-      "title": "Garotas Malvadas"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-06T23:11:00-03:00",
-      "title": "Murder at Carter County Mines"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-06T23:55:00-03:00",
-      "title": "Crimes e Mentiras - Ted Bundy"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-07T00:03:00-03:00",
-      "title": "Crimes e Mentiras - Ted Bundy"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-07T00:43:00-03:00",
-      "title": "O Assassinato nas Montanhas Rochosas"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-07T02:58:00-03:00",
-      "title": "Famílias Psicopatas"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-07T04:48:00-03:00",
+      "start_date": "2026-12-07T05:13:00-03:00",
       "title": "Sinais de um Psicopata"
     },
     {
@@ -135,84 +50,189 @@
     },
     {
       "desc": "",
-      "start_date": "2026-12-07T06:22:00-03:00",
-      "title": "Detetive Americano com Joe Kenda"
+      "start_date": "2026-12-07T06:25:00-03:00",
+      "title": "DNA Criminoso"
     },
     {
       "desc": "",
-      "start_date": "2026-12-07T07:06:00-03:00",
-      "title": "O Lado Sombrio de Hollywood"
+      "start_date": "2026-12-07T07:53:00-03:00",
+      "title": "Vivendo com o Inimigo"
     },
     {
       "desc": "",
-      "start_date": "2026-12-07T08:28:00-03:00",
-      "title": "O Mal na sua Essência: A História de Hadden Clark"
+      "start_date": "2026-12-07T09:21:00-03:00",
+      "title": "Vidas Destruídas"
     },
     {
       "desc": "",
-      "start_date": "2026-12-07T09:10:00-03:00",
-      "title": "Além do Placar - Crimes do Esporte"
+      "start_date": "2026-12-07T10:49:00-03:00",
+      "title": "Emboscada"
     },
     {
       "desc": "",
-      "start_date": "2026-12-07T09:53:00-03:00",
-      "title": "Playboy - Fama e Morte"
+      "start_date": "2026-12-07T12:17:00-03:00",
+      "title": "Diabólicos - A Face Oculta do Amor"
     },
     {
       "desc": "",
-      "start_date": "2026-12-07T10:36:00-03:00",
-      "title": "Hillsong - O Escândalo por Trás da Megaigreja"
+      "start_date": "2026-12-07T13:45:00-03:00",
+      "title": "Casados com o Inimigo"
     },
     {
       "desc": "",
-      "start_date": "2026-12-07T11:18:00-03:00",
-      "title": "Playboy - Fama e Morte"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-07T13:30:00-03:00",
-      "title": "People Magazine - Além da Notícia"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-07T15:44:00-03:00",
-      "title": "O Assassinato nas Montanhas Rochosas"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-07T17:59:00-03:00",
-      "title": "Famílias Psicopatas"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-07T20:14:00-03:00",
-      "title": "Férias Mortais"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-07T20:59:00-03:00",
-      "title": "Letalmente Loira"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-07T21:43:00-03:00",
-      "title": "Rivalidades Fatais"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-07T22:27:00-03:00",
+      "start_date": "2026-12-07T15:57:00-03:00",
       "title": "Garotas Malvadas"
     },
     {
       "desc": "",
-      "start_date": "2026-12-07T23:11:00-03:00",
-      "title": "Murder at Carter County Mines"
+      "start_date": "2026-12-07T18:09:00-03:00",
+      "title": "Olhos Da Lei"
     },
     {
       "desc": "",
-      "start_date": "2026-12-07T23:55:00-03:00",
-      "title": "Crimes e Mentiras - Ted Bundy"
+      "start_date": "2026-12-07T18:57:00-03:00",
+      "title": "Crimes que Viralizaram"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-07T20:25:00-03:00",
+      "title": "Impacto de um Crime"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-07T21:09:00-03:00",
+      "title": "Lobo em Pele de Cordeiro - Abuso de Poder"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-07T21:53:00-03:00",
+      "title": "Corpos na Água"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-07T22:37:00-03:00",
+      "title": "Assassinato de uma Sexta à Noite"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-07T23:21:00-03:00",
+      "title": "Sinais de um Psicopata"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-08T00:05:00-03:00",
+      "title": "Desesperados pela Verdade"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-08T00:49:00-03:00",
+      "title": "Seu Pior Pesadelo"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-08T01:33:00-03:00",
+      "title": "Mentiras Criminosas"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-08T02:17:00-03:00",
+      "title": "People Magazine - Além da Notícia"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-08T03:01:00-03:00",
+      "title": "Assassinato de uma Sexta à Noite"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-08T03:45:00-03:00",
+      "title": "Ainda um Mistério"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-08T04:29:00-03:00",
+      "title": "Câmera Crime"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-08T05:13:00-03:00",
+      "title": "Sinais de um Psicopata"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-08T05:13:00-03:00",
+      "title": "Sinais de um Psicopata"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-08T06:25:00-03:00",
+      "title": "DNA Criminoso"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-08T07:53:00-03:00",
+      "title": "Vivendo com o Inimigo"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-08T09:21:00-03:00",
+      "title": "Vidas Destruídas"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-08T10:49:00-03:00",
+      "title": "Emboscada"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-08T12:17:00-03:00",
+      "title": "Diabólicos - A Face Oculta do Amor"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-08T13:45:00-03:00",
+      "title": "Casados com o Inimigo"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-08T15:57:00-03:00",
+      "title": "Garotas Malvadas"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-08T18:09:00-03:00",
+      "title": "Olhos Da Lei"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-08T18:57:00-03:00",
+      "title": "Crimes que Viralizaram"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-08T20:25:00-03:00",
+      "title": "Impacto de um Crime"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-08T21:09:00-03:00",
+      "title": "Lobo em Pele de Cordeiro - Abuso de Poder"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-08T21:53:00-03:00",
+      "title": "Corpos na Água"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-08T22:37:00-03:00",
+      "title": "Assassinato de uma Sexta à Noite"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-08T23:21:00-03:00",
+      "title": "Sinais de um Psicopata"
     }
   ],
-  "start_date": "2026-12-06"
+  "start_date": "2026-12-07"
 }

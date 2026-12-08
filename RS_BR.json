@@ -5,22 +5,22 @@
   "epg_list": [
     {
       "desc": "O telejornal cobre os fatos do dia e as últimas notícias da noite. Conta com a colaboração de colunistas em áreas como economia e cultura.",
-      "start_date": "2026-12-08T00:30:00-03:00",
+      "start_date": "2026-12-08T00:25:00-03:00",
       "title": "Jornal da Globo"
     },
     {
       "desc": "Entre o interior do Nordeste e a metrópole de São Paulo, dois mundos aparentemente distantes se conectam em uma história sobre amor. Rosenda é uma mulher que desafia o destino para tentar reconstruir a família e reencontrar o próprio caminho.",
-      "start_date": "2026-12-08T01:20:00-03:00",
+      "start_date": "2026-12-08T01:15:00-03:00",
       "title": "Lá na Minha Terra"
     },
     {
       "desc": "Bela, ginecologista e obstetra, perde a melhor amiga em acidente de carro e precisa enfrentar a dor do luto enquanto tenta cumprir a última promessa que lhe fez nos minutos finais de vida.",
-      "start_date": "2026-12-08T02:00:00-03:00",
+      "start_date": "2026-12-08T01:55:00-03:00",
       "title": "Por Você"
     },
     {
       "desc": "Depois de se envolver em uma falcatrua, o malandro Valdomiro vai morar em uma pensão no subúrbio carioca. Dona Jô, proprietária do local, acredita que o rapaz tem um bom coração e decide recebê-lo como hóspede.",
-      "start_date": "2026-12-08T02:45:00-03:00",
+      "start_date": "2026-12-08T02:40:00-03:00",
       "title": "Vai que Cola"
     },
     {
@@ -74,18 +74,18 @@
       "title": "Roque Santeiro - Edição Especial"
     },
     {
-      "desc": "As crianças acidentalmente quebram um presépio da coleção do pai e devem substituí-lo, mas o problema é que é uma peça antiga única.",
-      "start_date": "2026-12-08T15:35:00-03:00",
-      "title": "Pai a Gente Só Tem Um 3"
+      "desc": "Um ex-militar viaja com um grupo de desbravadores até a mítica Ilha da Caveira, onde seu irmão desapareceu. A equipe de exploradores se aventura nas profundezas da ilha desconhecida, sem saber que está entrando nos domínios do mítico Kong.",
+      "start_date": "2026-12-08T15:30:00-03:00",
+      "title": "Kong - A Ilha da Caveira"
     },
     {
       "desc": "As principais notícias do dia no Rio Grande do Sul.",
-      "start_date": "2026-12-08T17:00:00-03:00",
+      "start_date": "2026-12-08T17:05:00-03:00",
       "title": "Boletim RBS Notícias"
     },
     {
       "desc": "Maria da Paz é uma jovem humilde que vem de uma família de justiceiros profissionais e se apaixona por um membro do clã rival nos negócios, o advogado Amadeu. A violência e a sede por vingança das famílias travam este grande amor.",
-      "start_date": "2026-12-08T17:10:00-03:00",
+      "start_date": "2026-12-08T17:15:00-03:00",
       "title": "Vale a Pena Ver de Novo - A Dona do Pedaço"
     },
     {
@@ -114,9 +114,14 @@
       "title": "Quem Ama Cuida"
     },
     {
-      "desc": "O relato do resgate de um time mirim de futebol na caverna Tham Luang, na Tailândia, onde eles ficaram presos devido a chuvas torrenciais e inundações.",
+      "desc": "A versão brasileira do programa \"Next Level Chef\", de Gordon Ramsay, seleciona participantes entre chefs profissionais, amadores e da internet, que se dividem e realizam diversas provas, mostrando habilidades e enfrentando desafios.",
       "start_date": "2026-12-08T22:40:00-03:00",
-      "title": "Treze Vidas - O Resgate"
+      "title": "Chef de Alto Nível"
+    },
+    {
+      "desc": "Em tributo à comunidade LGBTQIA+, Paulo celebra drags pioneiras, resgatando a história da Nostro Mundo com Sylvetty Montilla, Gretta Starr e Marcinha do Corintho.",
+      "start_date": "2026-12-08T23:35:00-03:00",
+      "title": "Avisa Lá que Eu Vou"
     }
   ],
   "start_date": "2026-12-08"

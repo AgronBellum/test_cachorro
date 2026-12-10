@@ -1,123 +1,133 @@
 {
-  "end_date": "2026-12-09",
+  "end_date": "2026-12-10",
   "name": "Globo RBS TV POA",
   "provider": "mi.tv",
   "epg_list": [
     {
       "desc": "O telejornal cobre os fatos do dia e as últimas notícias da noite. Conta com a colaboração de colunistas em áreas como economia e cultura.",
-      "start_date": "2026-12-09T00:35:00-03:00",
+      "start_date": "2026-12-10T00:25:00-03:00",
       "title": "Jornal da Globo"
     },
     {
+      "desc": "Destaques das principais rodadas da maior liga de futebol americano do mundo.",
+      "start_date": "2026-12-10T01:15:00-03:00",
+      "title": "Radar NFL"
+    },
+    {
       "desc": "Entre o interior do Nordeste e a metrópole de São Paulo, dois mundos aparentemente distantes se conectam em uma história sobre amor. Rosenda é uma mulher que desafia o destino para tentar reconstruir a família e reencontrar o próprio caminho.",
-      "start_date": "2026-12-09T01:25:00-03:00",
+      "start_date": "2026-12-10T01:20:00-03:00",
       "title": "Lá na Minha Terra"
     },
     {
       "desc": "Bela, ginecologista e obstetra, perde a melhor amiga em acidente de carro e precisa enfrentar a dor do luto enquanto tenta cumprir a última promessa que lhe fez nos minutos finais de vida.",
-      "start_date": "2026-12-09T02:05:00-03:00",
+      "start_date": "2026-12-10T02:00:00-03:00",
       "title": "Por Você"
     },
     {
       "desc": "Depois de se envolver em uma falcatrua, o malandro Valdomiro vai morar em uma pensão no subúrbio carioca. Dona Jô, proprietária do local, acredita que o rapaz tem um bom coração e decide recebê-lo como hóspede.",
-      "start_date": "2026-12-09T02:50:00-03:00",
+      "start_date": "2026-12-10T02:45:00-03:00",
       "title": "Vai que Cola"
     },
     {
       "desc": "Depois de se envolver em uma falcatrua, o malandro Valdomiro vai morar em uma pensão no subúrbio carioca. Dona Jô, proprietária do local, acredita que o rapaz tem um bom coração e decide recebê-lo como hóspede.",
-      "start_date": "2026-12-09T03:30:00-03:00",
+      "start_date": "2026-12-10T03:25:00-03:00",
       "title": "Vai que Cola"
     },
     {
       "desc": "Os assuntos mais importantes do Brasil e do mundo durante as primeiras horas da manhã. Voltado para o público que acorda cedo, o telejornal conta ainda com a participação de correspondentes internacionais.",
-      "start_date": "2026-12-09T04:00:00-03:00",
+      "start_date": "2026-12-10T04:00:00-03:00",
       "title": "Hora 1"
     },
     {
       "desc": "As primeiras notícias locais das manhãs e repercussões sobre os fatos mais importantes do dia estão no programa, que traz ainda orientações de trânsito.",
-      "start_date": "2026-12-09T06:00:00-03:00",
+      "start_date": "2026-12-10T06:00:00-03:00",
       "title": "Bom Dia Rio Grande"
     },
     {
       "desc": "A cobertura de notícias do Brasil e do mundo com comentários sobre política, economia, esportes e gastronomia.",
-      "start_date": "2026-12-09T08:30:00-03:00",
+      "start_date": "2026-12-10T08:30:00-03:00",
       "title": "Bom Dia Brasil"
     },
     {
       "desc": "O programa é uma mistura de jornalismo, informação, humor e música. Com a participação de comentaristas, jornalistas e convidados especiais, os assuntos são abordados em um formato de bate-papo.",
-      "start_date": "2026-12-09T09:30:00-03:00",
+      "start_date": "2026-12-10T09:30:00-03:00",
       "title": "Encontro com Patrícia Poeta"
     },
     {
       "desc": "Com ótimo humor e dinamismo, Ana Maria Braga fala de culinária, artesanato, saúde, comportamento e muitos outros assuntos do dia a dia.",
-      "start_date": "2026-12-09T10:30:00-03:00",
+      "start_date": "2026-12-10T10:35:00-03:00",
       "title": "Mais Você"
     },
     {
       "desc": "As últimas notícias, prestação de serviço, campanhas comunitárias e informações necessárias para o dia a dia dos gaúchos, como trânsito e previsão do tempo no estado.",
-      "start_date": "2026-12-09T11:30:00-03:00",
+      "start_date": "2026-12-10T11:45:00-03:00",
       "title": "Jornal do Almoço"
     },
     {
       "desc": "As últimas notícias dos principais eventos do mundo esportivo, com foco nos times do estado.",
-      "start_date": "2026-12-09T12:20:00-03:00",
+      "start_date": "2026-12-10T13:00:00-03:00",
       "title": "Globo Esporte RS"
     },
     {
       "desc": "As principais notícias do dia a dia e temas de interesse geral no Brasil e no mundo, além de reportagens e séries especiais.",
-      "start_date": "2026-12-09T12:45:00-03:00",
+      "start_date": "2026-12-10T13:25:00-03:00",
       "title": "Jornal Hoje"
     },
     {
-      "desc": "Torneio anual que reúne as seis equipes campeãs continentais de futebol masculino da temporada.",
-      "start_date": "2026-12-09T13:35:00-03:00",
-      "title": "Palmeiras x Toluca"
-    },
-    {
       "desc": "Em Asa Branca, moradores vivem em função dos supostos milagres de Roque Santeiro, que teria morrido como mártir. O falso santo, porém, reaparece em carne e osso 17 anos depois, ameaçando o poder e a riqueza das autoridades locais.",
-      "start_date": "2026-12-09T16:15:00-03:00",
+      "start_date": "2026-12-10T14:45:00-03:00",
       "title": "Roque Santeiro - Edição Especial"
     },
     {
+      "desc": "Após um golpe restaurar a monarquia no Brasil, a chapeira Tina descobre que é herdeira da família real. Agora, Tina precisa equilibrar a política com sua vida amorosa.",
+      "start_date": "2026-12-10T15:40:00-03:00",
+      "title": "Caindo na Real"
+    },
+    {
       "desc": "As principais notícias do dia no Rio Grande do Sul.",
-      "start_date": "2026-12-09T16:50:00-03:00",
+      "start_date": "2026-12-10T17:00:00-03:00",
       "title": "Boletim RBS Notícias"
     },
     {
       "desc": "Maria da Paz é uma jovem humilde que vem de uma família de justiceiros profissionais e se apaixona por um membro do clã rival nos negócios, o advogado Amadeu. A violência e a sede por vingança das famílias travam este grande amor.",
-      "start_date": "2026-12-09T17:00:00-03:00",
+      "start_date": "2026-12-10T17:10:00-03:00",
       "title": "Vale a Pena Ver de Novo - A Dona do Pedaço"
     },
     {
       "desc": "Entre o interior do Nordeste e a metrópole de São Paulo, dois mundos aparentemente distantes se conectam em uma história sobre amor. Rosenda é uma mulher que desafia o destino para tentar reconstruir a família e reencontrar o próprio caminho.",
-      "start_date": "2026-12-09T18:15:00-03:00",
+      "start_date": "2026-12-10T18:25:00-03:00",
       "title": "Lá na Minha Terra"
     },
     {
       "desc": "Acompanhe os principais assuntos do dia, projetando também o que será manchete no dia seguinte. Falando sobre política, economia, consumo, serviço, esporte, polícia até comportamento e cultura.",
-      "start_date": "2026-12-09T19:00:00-03:00",
+      "start_date": "2026-12-10T19:10:00-03:00",
       "title": "RBS Notícias"
     },
     {
       "desc": "Bela, ginecologista e obstetra, perde a melhor amiga em acidente de carro e precisa enfrentar a dor do luto enquanto tenta cumprir a última promessa que lhe fez nos minutos finais de vida.",
-      "start_date": "2026-12-09T19:40:00-03:00",
+      "start_date": "2026-12-10T19:40:00-03:00",
       "title": "Por Você"
     },
     {
       "desc": "As principais notícias do Brasil e do mundo, tendo sempre em pauta atualidades, matérias de denúncia e investigação. O telejornal aborda política, economia, jornalismo internacional, esporte e a tradicional previsão do tempo.",
-      "start_date": "2026-12-09T20:30:00-03:00",
+      "start_date": "2026-12-10T20:30:00-03:00",
       "title": "Jornal Nacional"
     },
     {
       "desc": "Após ser demitida, Adriana tem sua casa destruída por uma enchente que também leva seu marido. Ainda sem entender como seguir, ela vai parar em um abrigo. Lá, Adriana cruza pela primeira vez com o caminho de Pedro.",
-      "start_date": "2026-12-09T21:30:00-03:00",
+      "start_date": "2026-12-10T21:30:00-03:00",
       "title": "Quem Ama Cuida"
     },
     {
-      "desc": "",
-      "start_date": "2026-12-09T22:40:00-03:00",
-      "title": "Prêmio Multishow 2026"
+      "desc": "A versão brasileira do programa \"Next Level Chef\", de Gordon Ramsay, seleciona participantes entre chefs profissionais, amadores e da internet, que se dividem e realizam diversas provas, mostrando habilidades e enfrentando desafios.",
+      "start_date": "2026-12-10T22:40:00-03:00",
+      "title": "Chef de Alto Nível"
+    },
+    {
+      "desc": "Fábio Porchat explora as boas histórias que as pessoas têm para contar. Em um cenário intimista e com artistas no centro da plateia, ele convida famosos e anônimos a compartilhar experiências, sejam elas inesquecíveis, engraçadas ou até assustadoras.",
+      "start_date": "2026-12-10T23:35:00-03:00",
+      "title": "Que História É Essa, Porchat?"
     }
   ],
-  "start_date": "2026-12-09"
+  "start_date": "2026-12-10"
 }

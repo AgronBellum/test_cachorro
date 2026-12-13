@@ -1,118 +1,118 @@
 {
-  "end_date": "2026-12-12",
+  "end_date": "2026-12-13",
   "name": "Globo RBS TV POA",
   "provider": "mi.tv",
   "epg_list": [
     {
-      "desc": "O telejornal cobre os fatos do dia e as últimas notícias da noite. Conta com a colaboração de colunistas em áreas como economia e cultura.",
-      "start_date": "2026-12-12T00:40:00-03:00",
-      "title": "Jornal da Globo"
+      "desc": "Edição número 158 do evento brasileiro de MMA, realizado no Rio de Janeiro, RJ.",
+      "start_date": "2026-12-13T00:30:00-03:00",
+      "title": "Jungle Fight 158"
     },
     {
-      "desc": "A história da família Pearson começa em 1979, no dia que os trigêmeos Jack, Kate e Randall chegam em casa da maternidade. Revelações sobre os pais Jack e Rebecca surgem nos momentos de amor, mas também de dor, e moldam para sempre a vida de todos.",
-      "start_date": "2026-12-12T01:30:00-03:00",
-      "title": "This Is Us - Histórias de Família"
+      "desc": "Os encontros e desencontros amorosos de André, um jovem médico que, ao retornar ao Brasil, após mais de um ano cuidando de doentes na África, descobre que havia trocado cartas de amor não com sua namorada de longa data, mas sim com a irmã da moça.",
+      "start_date": "2026-12-13T01:15:00-03:00",
+      "title": "O Amor Dá Voltas"
     },
     {
-      "desc": "Encerramento da programação.",
-      "start_date": "2026-12-12T02:35:00-03:00",
-      "title": "Manutenção"
+      "desc": "Entre o interior do Nordeste e a metrópole de São Paulo, dois mundos aparentemente distantes se conectam em uma história sobre amor. Rosenda é uma mulher que desafia o destino para tentar reconstruir a família e reencontrar o próprio caminho.",
+      "start_date": "2026-12-13T03:05:00-03:00",
+      "title": "Lá na Minha Terra"
     },
     {
-      "desc": "Encerramento da programação.",
-      "start_date": "2026-12-12T04:50:00-03:00",
-      "title": "Manutenção"
+      "desc": "Bela, ginecologista e obstetra, perde a melhor amiga em acidente de carro e precisa enfrentar a dor do luto enquanto tenta cumprir a última promessa que lhe fez nos minutos finais de vida.",
+      "start_date": "2026-12-13T03:45:00-03:00",
+      "title": "Por Você"
     },
     {
-      "desc": "As primeiras notícias locais das manhãs e repercussões sobre os fatos mais importantes do dia estão no programa, que traz ainda orientações de trânsito.",
-      "start_date": "2026-12-12T06:00:00-03:00",
-      "title": "Bom Dia Rio Grande"
+      "desc": "Mônica, Cebolinha, Magali e Cascão se esquecem de fazer o dever de casa e fogem da escola. Mas nem tudo sai como o esperado, e os pais de Mônica decidem mudá-la de colégio. Mesmo fazendo novos amigos, a turminha sente saudade de estar sempre junta. Cebolinha então resolve bolar um plano infalível com Magali e Cascão para trazer a dona da rua de volta, mesmo que para isso precise recuperar o coelhinho Sansão para a amiga.",
+      "start_date": "2026-12-13T04:30:00-03:00",
+      "title": "Turma da Mônica - Lições"
     },
     {
-      "desc": "A cobertura de notícias do Brasil e do mundo com comentários sobre política, economia, esportes e gastronomia.",
-      "start_date": "2026-12-12T08:30:00-03:00",
-      "title": "Bom Dia Brasil"
+      "desc": "O programa apresenta reportagens especiais sobre atualidades, saúde, ciência, natureza e muita aventura, com destinos exóticos do Brasil e do mundo.",
+      "start_date": "2026-12-13T05:50:00-03:00",
+      "title": "Globo Repórter"
     },
     {
-      "desc": "O programa é uma mistura de jornalismo, informação, humor e música. Com a participação de comentaristas, jornalistas e convidados especiais, os assuntos são abordados em um formato de bate-papo.",
-      "start_date": "2026-12-12T09:30:00-03:00",
-      "title": "Encontro com Patrícia Poeta"
+      "desc": "As principais notícias sobre o agronegócio, os índices do setor agrícola e informações sobre a vida no campo, além de reportagens especiais.",
+      "start_date": "2026-12-13T06:00:00-03:00",
+      "title": "Globo Rural"
     },
     {
-      "desc": "Com ótimo humor e dinamismo, Ana Maria Braga fala de culinária, artesanato, saúde, comportamento e muitos outros assuntos do dia a dia.",
-      "start_date": "2026-12-12T10:35:00-03:00",
-      "title": "Mais Você"
+      "desc": "As principais notícias do Brasil para começar o final de semana bem-informado.",
+      "start_date": "2026-12-13T06:50:00-03:00",
+      "title": "Bom Dia Sábado"
+    },
+    {
+      "desc": "Informações e reportagens de grande interesse para empreendedores, pequenos e médios empresários.",
+      "start_date": "2026-12-13T07:50:00-03:00",
+      "title": "Pequenas Empresas & Grandes Negócios"
+    },
+    {
+      "desc": "Uma atração democrática, que aborda as diversas áreas da cultura gaúcha e apresenta quadros de turismo, gastronomia e informações do agronegócio.",
+      "start_date": "2026-12-13T08:30:00-03:00",
+      "title": "Galpão Crioulo"
+    },
+    {
+      "desc": "A equipe do programa discute e comenta assuntos que são comuns a todas as famílias. O que está sendo falado na imprensa, o que se fala nas ruas e, é claro, dentro de casa.",
+      "start_date": "2026-12-13T09:00:00-03:00",
+      "title": "É de Casa"
     },
     {
       "desc": "As últimas notícias, prestação de serviço, campanhas comunitárias e informações necessárias para o dia a dia dos gaúchos, como trânsito e previsão do tempo no estado.",
-      "start_date": "2026-12-12T11:45:00-03:00",
+      "start_date": "2026-12-13T11:30:00-03:00",
       "title": "Jornal do Almoço"
     },
     {
       "desc": "As últimas notícias dos principais eventos do mundo esportivo, com foco nos times do estado.",
-      "start_date": "2026-12-12T12:50:00-03:00",
+      "start_date": "2026-12-13T12:25:00-03:00",
       "title": "Globo Esporte RS"
     },
     {
-      "desc": "As seleções que disputam o mundial conhecem suas adversárias e respectivos grupos.",
-      "start_date": "2026-12-12T13:20:00-03:00",
-      "title": "Sorteio da Copa do Mundo Feminina da FIFA 2027"
-    },
-    {
       "desc": "As principais notícias do dia a dia e temas de interesse geral no Brasil e no mundo, além de reportagens e séries especiais.",
-      "start_date": "2026-12-12T14:55:00-03:00",
+      "start_date": "2026-12-13T12:45:00-03:00",
       "title": "Jornal Hoje"
     },
     {
-      "desc": "Em Asa Branca, moradores vivem em função dos supostos milagres de Roque Santeiro, que teria morrido como mártir. O falso santo, porém, reaparece em carne e osso 17 anos depois, ameaçando o poder e a riqueza das autoridades locais.",
-      "start_date": "2026-12-12T16:15:00-03:00",
-      "title": "Roque Santeiro - Edição Especial"
+      "desc": "Torneio anual que reúne as seis equipes campeãs continentais de futebol masculino da temporada.",
+      "start_date": "2026-12-13T13:35:00-03:00",
+      "title": "Palmeiras x Mamelodi Sundowns"
     },
     {
-      "desc": "As principais notícias do dia no Rio Grande do Sul.",
-      "start_date": "2026-12-12T16:55:00-03:00",
-      "title": "Boletim RBS Notícias"
+      "desc": "Marcos Mion traz alegria ao programa de auditório com quadros animados, desafios inéditos e atrações musicais especiais.",
+      "start_date": "2026-12-13T16:15:00-03:00",
+      "title": "Caldeirão com Mion"
     },
     {
-      "desc": "Maria da Paz é uma jovem humilde que vem de uma família de justiceiros profissionais e se apaixona por um membro do clã rival nos negócios, o advogado Amadeu. A violência e a sede por vingança das famílias travam este grande amor.",
-      "start_date": "2026-12-12T17:05:00-03:00",
-      "title": "Vale a Pena Ver de Novo - A Dona do Pedaço"
-    },
-    {
-      "desc": "Ismália se irrita ao chegar em Lavra Seca, e Josélia e Heraldo tentam ajudar a patroa. Raimundo pede ajuda a Natércia para resolver o problema causado por seu gado. Daniel admira Lina nadando no rio. Delfina e Francisco se encantam com Águeda. Ismália visita Rosenda, e afirma que Alice deseja conhecer os irmãos. Raimundo encontra Daniel olhando para Lina e parte para cima do rapaz.",
-      "start_date": "2026-12-12T18:25:00-03:00",
+      "desc": "Entre o interior do Nordeste e a metrópole de São Paulo, dois mundos aparentemente distantes se conectam em uma história sobre amor. Rosenda é uma mulher que desafia o destino para tentar reconstruir a família e reencontrar o próprio caminho.",
+      "start_date": "2026-12-13T18:25:00-03:00",
       "title": "Lá na Minha Terra"
     },
     {
       "desc": "Acompanhe os principais assuntos do dia, projetando também o que será manchete no dia seguinte. Falando sobre política, economia, consumo, serviço, esporte, polícia até comportamento e cultura.",
-      "start_date": "2026-12-12T19:10:00-03:00",
+      "start_date": "2026-12-13T19:10:00-03:00",
       "title": "RBS Notícias"
     },
     {
-      "desc": "Peixe homenageia Juli e dedica seu diploma à Bela, e Vanessa recebe resultado do exame de DNA. Sílvia se revolta com Vanessa. Todos comemoram a formatura dos alunos, e Zé observa Leandra dançar com Toy. Vanessa cobra agilidade de Aroldo na disputa pela guarda dos filhos e revela seus planos de prejudicar a carreira de Bela. Aroldo tenta sensibilizar Glorinha.",
-      "start_date": "2026-12-12T19:40:00-03:00",
+      "desc": "Bela, ginecologista e obstetra, perde a melhor amiga em acidente de carro e precisa enfrentar a dor do luto enquanto tenta cumprir a última promessa que lhe fez nos minutos finais de vida.",
+      "start_date": "2026-12-13T19:45:00-03:00",
       "title": "Por Você"
     },
     {
       "desc": "As principais notícias do Brasil e do mundo, tendo sempre em pauta atualidades, matérias de denúncia e investigação. O telejornal aborda política, economia, jornalismo internacional, esporte e a tradicional previsão do tempo.",
-      "start_date": "2026-12-12T20:30:00-03:00",
+      "start_date": "2026-12-13T20:30:00-03:00",
       "title": "Jornal Nacional"
     },
     {
-      "desc": "Adriana tenta tirar informações de Laura sobre Zeni. Elenice comenta com Rosa que notou a presença de dois homens observando-a. Maurício e Felipe se reaproximam e decidem enfrentar Fábia e Otoniel. Um dos amigos de Tom lhe mostra uma foto de Elenice com Cléber. A delegada Marcela pergunta a Adriana por que Zeni esteve em sua casa e Tiago conta a Silvana que Laurentino se separou de Mirtes.",
-      "start_date": "2026-12-12T21:30:00-03:00",
+      "desc": "Após ser demitida, Adriana tem sua casa destruída por uma enchente que também leva seu marido. Ainda sem entender como seguir, ela vai parar em um abrigo. Lá, Adriana cruza pela primeira vez com o caminho de Pedro.",
+      "start_date": "2026-12-13T21:30:00-03:00",
       "title": "Quem Ama Cuida"
     },
     {
-      "desc": "O programa apresenta reportagens especiais sobre atualidades, saúde, ciência, natureza e muita aventura, com destinos exóticos do Brasil e do mundo.",
-      "start_date": "2026-12-12T22:40:00-03:00",
-      "title": "Globo Repórter"
-    },
-    {
-      "desc": "O município de São Miguel das Missões recebe o espetáculo multimídia \"Vozes do Patrimônio Missões 400 Anos\", uma celebração cultural que revisitou quatro séculos de história da região por meio de projeções e apresentações musicais.",
-      "start_date": "2026-12-12T23:30:00-03:00",
-      "title": "Especial Vozes do Patrimônio"
+      "desc": "Serginho Groisman promove debates sobre temas relevantes com a participação da plateia, artistas e personalidades de diferentes áreas.",
+      "start_date": "2026-12-13T22:40:00-03:00",
+      "title": "Altas Horas"
     }
   ],
-  "start_date": "2026-12-12"
+  "start_date": "2026-12-13"
 }

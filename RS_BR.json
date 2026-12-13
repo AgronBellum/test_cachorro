@@ -4,29 +4,24 @@
   "provider": "mi.tv",
   "epg_list": [
     {
-      "desc": "Edição número 158 do evento brasileiro de MMA, realizado no Rio de Janeiro, RJ.",
-      "start_date": "2026-12-13T00:30:00-03:00",
-      "title": "Jungle Fight 158"
+      "desc": "Dois espiões, antes colegas, agora inimigos, se enfrentam para descobrir identidade de um infiltrado dentro de sua organização em meio a uma conspiração para assassinar presidente.",
+      "start_date": "2026-12-13T00:25:00-03:00",
+      "title": "Operação Hunt"
     },
     {
-      "desc": "Os encontros e desencontros amorosos de André, um jovem médico que, ao retornar ao Brasil, após mais de um ano cuidando de doentes na África, descobre que havia trocado cartas de amor não com sua namorada de longa data, mas sim com a irmã da moça.",
-      "start_date": "2026-12-13T01:15:00-03:00",
-      "title": "O Amor Dá Voltas"
+      "desc": "Depois de se envolver em uma falcatrua, o malandro Valdomiro vai morar em uma pensão no subúrbio carioca. Dona Jô, proprietária do local, acredita que o rapaz tem um bom coração e decide recebê-lo como hóspede.",
+      "start_date": "2026-12-13T02:25:00-03:00",
+      "title": "Vai que Cola"
     },
     {
-      "desc": "Entre o interior do Nordeste e a metrópole de São Paulo, dois mundos aparentemente distantes se conectam em uma história sobre amor. Rosenda é uma mulher que desafia o destino para tentar reconstruir a família e reencontrar o próprio caminho.",
-      "start_date": "2026-12-13T03:05:00-03:00",
-      "title": "Lá na Minha Terra"
+      "desc": "Depois de se envolver em uma falcatrua, o malandro Valdomiro vai morar em uma pensão no subúrbio carioca. Dona Jô, proprietária do local, acredita que o rapaz tem um bom coração e decide recebê-lo como hóspede.",
+      "start_date": "2026-12-13T03:15:00-03:00",
+      "title": "Vai que Cola"
     },
     {
-      "desc": "Bela, ginecologista e obstetra, perde a melhor amiga em acidente de carro e precisa enfrentar a dor do luto enquanto tenta cumprir a última promessa que lhe fez nos minutos finais de vida.",
-      "start_date": "2026-12-13T03:45:00-03:00",
-      "title": "Por Você"
-    },
-    {
-      "desc": "Mônica, Cebolinha, Magali e Cascão se esquecem de fazer o dever de casa e fogem da escola. Mas nem tudo sai como o esperado, e os pais de Mônica decidem mudá-la de colégio. Mesmo fazendo novos amigos, a turminha sente saudade de estar sempre junta. Cebolinha então resolve bolar um plano infalível com Magali e Cascão para trazer a dona da rua de volta, mesmo que para isso precise recuperar o coelhinho Sansão para a amiga.",
-      "start_date": "2026-12-13T04:30:00-03:00",
-      "title": "Turma da Mônica - Lições"
+      "desc": "Os assuntos mais importantes do Brasil e do mundo durante as primeiras horas da manhã. Voltado para o público que acorda cedo, o telejornal conta ainda com a participação de correspondentes internacionais.",
+      "start_date": "2026-12-13T04:00:00-03:00",
+      "title": "Hora 1"
     },
     {
       "desc": "O programa apresenta reportagens especiais sobre atualidades, saúde, ciência, natureza e muita aventura, com destinos exóticos do Brasil e do mundo.",
@@ -34,84 +29,54 @@
       "title": "Globo Repórter"
     },
     {
+      "desc": "A revista eletrônica do setor automotivo apresenta as últimas notícias sobre automóveis, nacionais e importados, além de lançamentos, segredos, curiosidades, comparativos e testes.",
+      "start_date": "2026-12-13T06:40:00-03:00",
+      "title": "AutoEsporte"
+    },
+    {
       "desc": "As principais notícias sobre o agronegócio, os índices do setor agrícola e informações sobre a vida no campo, além de reportagens especiais.",
-      "start_date": "2026-12-13T06:00:00-03:00",
+      "start_date": "2026-12-13T07:10:00-03:00",
       "title": "Globo Rural"
     },
     {
-      "desc": "As principais notícias do Brasil para começar o final de semana bem-informado.",
-      "start_date": "2026-12-13T06:50:00-03:00",
-      "title": "Bom Dia Sábado"
-    },
-    {
-      "desc": "Informações e reportagens de grande interesse para empreendedores, pequenos e médios empresários.",
-      "start_date": "2026-12-13T07:50:00-03:00",
-      "title": "Pequenas Empresas & Grandes Negócios"
-    },
-    {
-      "desc": "Uma atração democrática, que aborda as diversas áreas da cultura gaúcha e apresenta quadros de turismo, gastronomia e informações do agronegócio.",
-      "start_date": "2026-12-13T08:30:00-03:00",
-      "title": "Galpão Crioulo"
-    },
-    {
-      "desc": "A equipe do programa discute e comenta assuntos que são comuns a todas as famílias. O que está sendo falado na imprensa, o que se fala nas ruas e, é claro, dentro de casa.",
+      "desc": "Daniel abre a porteira de sua fazenda para receber grandes astros da música sertaneja. Juntos, eles relembram suas trajetórias, falam sobre suas inspirações e se deixam levar pelas modas de viola.",
       "start_date": "2026-12-13T09:00:00-03:00",
-      "title": "É de Casa"
+      "title": "Viver Sertanejo"
     },
     {
-      "desc": "As últimas notícias, prestação de serviço, campanhas comunitárias e informações necessárias para o dia a dia dos gaúchos, como trânsito e previsão do tempo no estado.",
-      "start_date": "2026-12-13T11:30:00-03:00",
-      "title": "Jornal do Almoço"
+      "desc": "Todas as emoções do principal torneio de futebol feminino entre clubes do Rio Grande do Sul.",
+      "start_date": "2026-12-13T09:50:00-03:00",
+      "title": "Campeonato Gaúcho de Futebol Feminino"
     },
     {
-      "desc": "As últimas notícias dos principais eventos do mundo esportivo, com foco nos times do estado.",
-      "start_date": "2026-12-13T12:25:00-03:00",
-      "title": "Globo Esporte RS"
+      "desc": "Um incidente misterioso faz com que a lua saia de sua órbita e comece a se dirigir em direção à Terra. O mundo está prestes a ser totalmente destruído, mas três heróis improváveis embarcam em uma missão para impedir isso.",
+      "start_date": "2026-12-13T12:30:00-03:00",
+      "title": "Moonfall: Ameaça Lunar"
     },
     {
-      "desc": "As principais notícias do dia a dia e temas de interesse geral no Brasil e no mundo, além de reportagens e séries especiais.",
-      "start_date": "2026-12-13T12:45:00-03:00",
-      "title": "Jornal Hoje"
+      "desc": "Os convidados Maria Beltrão, Luana Martau, Pablo e Priscila Senna, além da etapa decisiva do Show em Família. As quatro famílias de diferentes regiões do país classificadas nas etapas anteriores voltam para disputar vagas para a semifinal da competição, que busca revelar a família mais musical do Brasil. Além de avaliar as apresentações, os convidados conversam com Eliana sobre as trajetórias, e revelam detalhes da vida pessoal e da relação com os seus familiares.",
+      "start_date": "2026-12-13T14:40:00-03:00",
+      "title": "Em Família com Eliana"
     },
     {
-      "desc": "Torneio anual que reúne as seis equipes campeãs continentais de futebol masculino da temporada.",
-      "start_date": "2026-12-13T13:35:00-03:00",
-      "title": "Palmeiras x Mamelodi Sundowns"
+      "desc": "Os Eternos são uma raça de seres imortais que viveram durante a antiguidade da Terra, moldando sua história e suas civilizações enquanto batalhavam contra os malignos Deviantes.",
+      "start_date": "2026-12-13T15:35:00-03:00",
+      "title": "Eternos"
     },
     {
-      "desc": "Marcos Mion traz alegria ao programa de auditório com quadros animados, desafios inéditos e atrações musicais especiais.",
-      "start_date": "2026-12-13T16:15:00-03:00",
-      "title": "Caldeirão com Mion"
+      "desc": "Todo final de semana, Luciano Huck oferece o melhor do entretenimento, com quadros divertidos e emocionantes, muita música, a presença marcante de famosos e matérias especiais pelo Brasil.",
+      "start_date": "2026-12-13T17:30:00-03:00",
+      "title": "Domingão com Huck"
     },
     {
-      "desc": "Entre o interior do Nordeste e a metrópole de São Paulo, dois mundos aparentemente distantes se conectam em uma história sobre amor. Rosenda é uma mulher que desafia o destino para tentar reconstruir a família e reencontrar o próprio caminho.",
-      "start_date": "2026-12-13T18:25:00-03:00",
-      "title": "Lá na Minha Terra"
-    },
-    {
-      "desc": "Acompanhe os principais assuntos do dia, projetando também o que será manchete no dia seguinte. Falando sobre política, economia, consumo, serviço, esporte, polícia até comportamento e cultura.",
-      "start_date": "2026-12-13T19:10:00-03:00",
-      "title": "RBS Notícias"
-    },
-    {
-      "desc": "Bela, ginecologista e obstetra, perde a melhor amiga em acidente de carro e precisa enfrentar a dor do luto enquanto tenta cumprir a última promessa que lhe fez nos minutos finais de vida.",
-      "start_date": "2026-12-13T19:45:00-03:00",
-      "title": "Por Você"
-    },
-    {
-      "desc": "As principais notícias do Brasil e do mundo, tendo sempre em pauta atualidades, matérias de denúncia e investigação. O telejornal aborda política, economia, jornalismo internacional, esporte e a tradicional previsão do tempo.",
+      "desc": "Em forma de revista eletrônica, o programa mistura jornalismo, denúncia, esporte, humor, dramaturgia, música e ciência.",
       "start_date": "2026-12-13T20:30:00-03:00",
-      "title": "Jornal Nacional"
+      "title": "Fantástico"
     },
     {
-      "desc": "Após ser demitida, Adriana tem sua casa destruída por uma enchente que também leva seu marido. Ainda sem entender como seguir, ela vai parar em um abrigo. Lá, Adriana cruza pela primeira vez com o caminho de Pedro.",
-      "start_date": "2026-12-13T21:30:00-03:00",
-      "title": "Quem Ama Cuida"
-    },
-    {
-      "desc": "Serginho Groisman promove debates sobre temas relevantes com a participação da plateia, artistas e personalidades de diferentes áreas.",
-      "start_date": "2026-12-13T22:40:00-03:00",
-      "title": "Altas Horas"
+      "desc": "Aline Barros, Fernandinho, Gabriela Rocha e Thalles Roberto, grandes nomes do gospel nacional, apresentam seus sucessos e releituras de louvores. A atração evidencia a potência e a diversidade do gênero no Brasil, aproximando diferentes vozes e trajetórias no mesmo palco.",
+      "start_date": "2026-12-13T23:35:00-03:00",
+      "title": "Fé em Cena"
     }
   ],
   "start_date": "2026-12-13"

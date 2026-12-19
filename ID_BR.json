@@ -1,152 +1,22 @@
 {
-  "end_date": "2026-12-20",
+  "end_date": "2026-12-21",
   "name": "Discovery ID",
   "provider": "tvinside.com.br",
   "epg_list": [
     {
       "desc": "",
-      "start_date": "2026-12-18T00:05:00-03:00",
-      "title": "Assassinos do Apocalipse - Lory Daybell"
+      "start_date": "2026-12-19T00:43:00-03:00",
+      "title": "Como Não Matar Seu Amor"
     },
     {
       "desc": "",
-      "start_date": "2026-12-18T00:39:00-03:00",
-      "title": "Seu Pior Pesadelo"
+      "start_date": "2026-12-19T01:27:00-03:00",
+      "title": "Crimes Grandiosos: A Escada"
     },
     {
       "desc": "",
-      "start_date": "2026-12-18T01:23:00-03:00",
-      "title": "Mentiras Criminosas"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-18T02:06:00-03:00",
-      "title": "People Magazine - Além da Notícia"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-18T02:50:00-03:00",
-      "title": "Assassinato de uma Sexta à Noite"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-18T03:33:00-03:00",
-      "title": "Ainda um Mistério"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-18T04:17:00-03:00",
-      "title": "Câmera Crime"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-18T05:01:00-03:00",
-      "title": "Sinais de um Psicopata"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-18T06:00:00-03:00",
-      "title": "Sinais de um Psicopata"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-18T06:35:00-03:00",
-      "title": "DNA Criminoso"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-18T08:02:00-03:00",
-      "title": "Vivendo com o Inimigo"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-18T09:28:00-03:00",
-      "title": "Vidas Destruídas"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-18T10:55:00-03:00",
-      "title": "Emboscada"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-18T12:22:00-03:00",
-      "title": "Diabólicos - A Face Oculta do Amor"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-18T13:49:00-03:00",
-      "title": "Crime em Tempo Real"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-18T16:00:00-03:00",
-      "title": "Vivendo com o Inimigo - Sombras da Morte"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-18T18:10:00-03:00",
-      "title": "Olhos Da Lei"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-18T18:57:00-03:00",
-      "title": "Crimes que Viralizaram"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-18T20:25:00-03:00",
-      "title": "Crimes Misteriosos - O Monstro de Denver"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-18T21:09:00-03:00",
-      "title": "Amores Tóxicos"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-18T22:31:00-03:00",
-      "title": "Mary Kay Letourneau - Faces de um Escândalo"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-18T23:56:00-03:00",
-      "title": "Assassinos do Apocalipse - Lory Daybell"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-19T00:05:00-03:00",
-      "title": "Assassinos do Apocalipse - Lory Daybell"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-19T00:39:00-03:00",
-      "title": "Seu Pior Pesadelo"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-19T01:23:00-03:00",
-      "title": "Mentiras Criminosas"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-19T02:06:00-03:00",
-      "title": "People Magazine - Além da Notícia"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-19T02:50:00-03:00",
-      "title": "Assassinato de uma Sexta à Noite"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-19T03:33:00-03:00",
-      "title": "Ainda um Mistério"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-19T04:17:00-03:00",
-      "title": "Câmera Crime"
+      "start_date": "2026-12-19T03:38:00-03:00",
+      "title": "Crimes Grandiosos - Jodi Arias"
     },
     {
       "desc": "",
@@ -155,74 +25,184 @@
     },
     {
       "desc": "",
-      "start_date": "2026-12-19T06:00:00-03:00",
-      "title": "Sinais de um Psicopata"
+      "start_date": "2026-12-19T06:22:00-03:00",
+      "title": "Detetive Americano com Joe Kenda"
     },
     {
       "desc": "",
-      "start_date": "2026-12-19T06:35:00-03:00",
-      "title": "DNA Criminoso"
+      "start_date": "2026-12-19T07:06:00-03:00",
+      "title": "As 93 Vítimas de Samuel Little"
     },
     {
       "desc": "",
-      "start_date": "2026-12-19T08:02:00-03:00",
+      "start_date": "2026-12-19T08:34:00-03:00",
+      "title": "Letalmente Loira"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-19T09:18:00-03:00",
+      "title": "Rivalidades Fatais"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-19T10:02:00-03:00",
+      "title": "Garotas Malvadas"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-19T10:46:00-03:00",
+      "title": "Assassinatos na Hamburgueria"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-19T11:30:00-03:00",
+      "title": "Crimes e Mentiras: O Caso Chris Watts"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-19T12:17:00-03:00",
+      "title": "Lobo em Pele de Cordeiro"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-19T14:29:00-03:00",
       "title": "Vivendo com o Inimigo"
     },
     {
       "desc": "",
-      "start_date": "2026-12-19T09:28:00-03:00",
-      "title": "Vidas Destruídas"
+      "start_date": "2026-12-19T16:41:00-03:00",
+      "title": "Crimes Grandiosos: A Escada"
     },
     {
       "desc": "",
-      "start_date": "2026-12-19T10:55:00-03:00",
-      "title": "Emboscada"
+      "start_date": "2026-12-19T18:52:00-03:00",
+      "title": "Crimes Grandiosos - Jodi Arias"
     },
     {
       "desc": "",
-      "start_date": "2026-12-19T12:22:00-03:00",
-      "title": "Diabólicos - A Face Oculta do Amor"
+      "start_date": "2026-12-19T21:03:00-03:00",
+      "title": "Paixões Doentias"
     },
     {
       "desc": "",
-      "start_date": "2026-12-19T13:49:00-03:00",
-      "title": "Crime em Tempo Real"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-19T16:00:00-03:00",
-      "title": "Vivendo com o Inimigo - Sombras da Morte"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-19T18:10:00-03:00",
-      "title": "Olhos Da Lei"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-19T18:57:00-03:00",
-      "title": "Crimes que Viralizaram"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-19T20:25:00-03:00",
-      "title": "Crimes Misteriosos - O Monstro de Denver"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-19T21:09:00-03:00",
+      "start_date": "2026-12-19T21:47:00-03:00",
       "title": "Amores Tóxicos"
     },
     {
       "desc": "",
       "start_date": "2026-12-19T22:31:00-03:00",
-      "title": "Mary Kay Letourneau - Faces de um Escândalo"
+      "title": "Sob Efeito do Amor"
     },
     {
       "desc": "",
-      "start_date": "2026-12-19T23:56:00-03:00",
-      "title": "Assassinos do Apocalipse - Lory Daybell"
+      "start_date": "2026-12-19T23:15:00-03:00",
+      "title": "Casados com o Inimigo"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-19T23:59:00-03:00",
+      "title": "Encontros Infernais"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-20T00:43:00-03:00",
+      "title": "Como Não Matar Seu Amor"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-20T01:27:00-03:00",
+      "title": "Crimes Grandiosos: A Escada"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-20T03:38:00-03:00",
+      "title": "Crimes Grandiosos - Jodi Arias"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-20T05:01:00-03:00",
+      "title": "Sinais de um Psicopata"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-20T06:22:00-03:00",
+      "title": "Detetive Americano com Joe Kenda"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-20T07:06:00-03:00",
+      "title": "As 93 Vítimas de Samuel Little"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-20T08:34:00-03:00",
+      "title": "Letalmente Loira"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-20T09:18:00-03:00",
+      "title": "Rivalidades Fatais"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-20T10:02:00-03:00",
+      "title": "Garotas Malvadas"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-20T10:46:00-03:00",
+      "title": "Assassinatos na Hamburgueria"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-20T11:30:00-03:00",
+      "title": "Crimes e Mentiras: O Caso Chris Watts"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-20T12:17:00-03:00",
+      "title": "Lobo em Pele de Cordeiro"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-20T14:29:00-03:00",
+      "title": "Vivendo com o Inimigo"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-20T16:41:00-03:00",
+      "title": "Crimes Grandiosos: A Escada"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-20T18:52:00-03:00",
+      "title": "Crimes Grandiosos - Jodi Arias"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-20T21:03:00-03:00",
+      "title": "Paixões Doentias"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-20T21:47:00-03:00",
+      "title": "Amores Tóxicos"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-20T22:31:00-03:00",
+      "title": "Sob Efeito do Amor"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-20T23:15:00-03:00",
+      "title": "Casados com o Inimigo"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-20T23:59:00-03:00",
+      "title": "Encontros Infernais"
     }
   ],
-  "start_date": "2026-12-18"
+  "start_date": "2026-12-19"
 }

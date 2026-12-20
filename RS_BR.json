@@ -4,129 +4,79 @@
   "provider": "mi.tv",
   "epg_list": [
     {
-      "desc": "Edição número 159 do evento de artes marciais mistas, realizado no Ginásio Mauro Pinheiro, SP.",
-      "start_date": "2026-12-20T00:30:00-03:00",
-      "title": "Jungle Fight 159"
+      "desc": "Jack Ryan, um ex-agente da CIA, frustra uma tentativa de assassinato, ficando sujeito à fúria de um maníaco. Após neutralizar os vilões e decidir celebrar a ocasião, tudo parece estar de volta ao normal, mas não é assim que as coisas acontecem.",
+      "start_date": "2026-12-20T01:50:00-03:00",
+      "title": "Jogos Patrióticos"
     },
     {
-      "desc": "Um professor rabugento, uma cozinheira de luto e um aluno inteligente e encrenqueiro são obrigados a passar o Natal juntos na escola e criam um vínculo inesperado.",
-      "start_date": "2026-12-20T01:15:00-03:00",
-      "title": "Os Rejeitados"
+      "desc": "Os assuntos mais importantes do Brasil e do mundo durante as primeiras horas da manhã. Voltado para o público que acorda cedo, o telejornal conta ainda com a participação de correspondentes internacionais.",
+      "start_date": "2026-12-20T04:00:00-03:00",
+      "title": "Hora 1"
     },
     {
-      "desc": "Entre o interior do Nordeste e a metrópole de São Paulo, dois mundos aparentemente distantes se conectam em uma história sobre amor. Rosenda é uma mulher que desafia o destino para tentar reconstruir a família e reencontrar o próprio caminho.",
-      "start_date": "2026-12-20T03:05:00-03:00",
-      "title": "Lá na Minha Terra"
-    },
-    {
-      "desc": "Bela, ginecologista e obstetra, perde a melhor amiga em acidente de carro e precisa enfrentar a dor do luto enquanto tenta cumprir a última promessa que lhe fez nos minutos finais de vida.",
-      "start_date": "2026-12-20T03:45:00-03:00",
-      "title": "Por Você"
-    },
-    {
-      "desc": "Quincas é funcionário público cansado da vida que leva. Um dia, ele resolve deixar sua família e cair na farra, ganhando fama como Quincas Berro d'Água, mas acaba falecendo em uma de suas festas. A família tenta organizar um enterro respeitável, mas seus amigos planejam levá-lo em uma última aventura.",
-      "start_date": "2026-12-20T04:30:00-03:00",
-      "title": "Quincas Berro d'Água"
-    },
-    {
-      "desc": "Acompanhe a celebração da santa missa em João Pessoa.",
+      "desc": "Programa oferece a oportunidade de começar o dia alimentando a fé por meio da palavra de Deus.",
       "start_date": "2026-12-20T05:50:00-03:00",
       "title": "Santa Missa"
     },
     {
-      "desc": "As principais notícias sobre o agronegócio, os índices do setor agrícola e informações sobre a vida no campo, além de reportagens especiais.",
-      "start_date": "2026-12-20T06:00:00-03:00",
-      "title": "Globo Rural"
-    },
-    {
-      "desc": "As principais notícias do Brasil para começar o final de semana bem-informado.",
-      "start_date": "2026-12-20T06:50:00-03:00",
-      "title": "Bom Dia Sábado"
-    },
-    {
-      "desc": "Informações e reportagens de grande interesse para empreendedores, pequenos e médios empresários.",
-      "start_date": "2026-12-20T07:50:00-03:00",
-      "title": "Pequenas Empresas & Grandes Negócios"
+      "desc": "O programa apresenta reportagens especiais sobre atualidades, saúde, ciência, natureza e muita aventura, com destinos exóticos do Brasil e do mundo.",
+      "start_date": "2026-12-20T06:40:00-03:00",
+      "title": "Globo Repórter"
     },
     {
       "desc": "Uma atração democrática, que aborda as diversas áreas da cultura gaúcha e apresenta quadros de turismo, gastronomia e informações do agronegócio.",
-      "start_date": "2026-12-20T08:30:00-03:00",
+      "start_date": "2026-12-20T07:30:00-03:00",
       "title": "Galpão Crioulo"
     },
     {
-      "desc": "A equipe do programa discute e comenta assuntos que são comuns a todas as famílias. O que está sendo falado na imprensa, o que se fala nas ruas e, é claro, dentro de casa.",
-      "start_date": "2026-12-20T09:00:00-03:00",
-      "title": "É de Casa"
+      "desc": "A revista eletrônica do setor automotivo apresenta as últimas notícias sobre automóveis, nacionais e importados, além de lançamentos, segredos, curiosidades, comparativos e testes.",
+      "start_date": "2026-12-20T08:00:00-03:00",
+      "title": "AutoEsporte"
     },
     {
-      "desc": "As últimas notícias, prestação de serviço, campanhas comunitárias e informações necessárias para o dia a dia dos gaúchos, como trânsito e previsão do tempo no estado.",
-      "start_date": "2026-12-20T11:45:00-03:00",
-      "title": "Jornal do Almoço"
+      "desc": "As principais notícias sobre o agronegócio, os índices do setor agrícola e informações sobre a vida no campo, além de reportagens especiais.",
+      "start_date": "2026-12-20T08:35:00-03:00",
+      "title": "Globo Rural"
     },
     {
-      "desc": "As últimas notícias dos principais eventos do mundo esportivo, com foco nos times do estado.",
-      "start_date": "2026-12-20T13:00:00-03:00",
-      "title": "Globo Esporte RS"
+      "desc": "Daniel abre a porteira de sua fazenda para receber grandes astros da música sertaneja. Juntos, eles relembram suas trajetórias, falam sobre suas inspirações e se deixam levar pelas modas de viola.",
+      "start_date": "2026-12-20T10:15:00-03:00",
+      "title": "Viver Sertanejo"
     },
     {
-      "desc": "As principais notícias do dia a dia e temas de interesse geral no Brasil e no mundo, além de reportagens e séries especiais.",
-      "start_date": "2026-12-20T13:25:00-03:00",
-      "title": "Jornal Hoje"
+      "desc": "Tudo o que rolou durante a semana nos esportes e os gols pelo mundo afora. Entrevistas, reportagens sobre ciência esportiva e personagens históricos também fazem parte da atração.",
+      "start_date": "2026-12-20T11:15:00-03:00",
+      "title": "Esporte Espetacular"
     },
     {
-      "desc": "Em Asa Branca, moradores vivem em função dos supostos milagres de Roque Santeiro, que teria morrido como mártir. O falso santo, porém, reaparece em carne e osso 17 anos depois, ameaçando o poder e a riqueza das autoridades locais.",
-      "start_date": "2026-12-20T14:10:00-03:00",
-      "title": "Roque Santeiro - Edição Especial"
+      "desc": "Um vilão sequestra o Papai Noel do Polo Norte e um agente E.L.F. - Extremamente Grande e Formidável - une forças com o rastreador mais habilidoso do mundo para encontrá-lo e salvar o Natal.",
+      "start_date": "2026-12-20T12:30:00-03:00",
+      "title": "Operação Natal"
     },
     {
-      "desc": "De uma forma leve e divertida, muito entretenimento e informação a partir de personagens inspiradores em assuntos como cultura, bem-estar, lazer, música, viagem, gastronomia e sustentabilidade.",
-      "start_date": "2026-12-20T14:40:00-03:00",
-      "title": "Baita Sábado"
+      "desc": "Michel Teló, Thaís Fersoza e Gustavo Tubarão definem os finalistas do Show em Família. Na disputa, as famílias Carneiro, de Fortaleza, Ceará, Marriel, de Magé, Rio de Janeiro, e Moraes, de Maceió, Alagoas, se apresentam diante dos jurados da vez.",
+      "start_date": "2026-12-20T14:25:00-03:00",
+      "title": "Em Família com Eliana"
     },
     {
-      "desc": "Reality coloca dois times de chuleadores - liderados por Léo Brizolla e Rogério Melo - em batalhas para valorizar a dança tradicionalista.",
-      "start_date": "2026-12-20T15:30:00-03:00",
-      "title": "Desafio Farroupilha - Chula, Meu Galo"
+      "desc": "Após ser expulsa da Barbieland por ser uma boneca de aparência menos do que perfeita, Barbie parte para o mundo humano em busca da verdadeira felicidade.",
+      "start_date": "2026-12-20T15:25:00-03:00",
+      "title": "Barbie"
     },
     {
-      "desc": "Uma experiência que resgata o valor dos encontros. Porque existem momentos que não se medem pelo relógio, mas pelo estalo da lenha e pelo aroma da carne na brasa.",
-      "start_date": "2026-12-20T16:00:00-03:00",
-      "title": "Tempo Bueno"
+      "desc": "Todo final de semana, Luciano Huck oferece o melhor do entretenimento, com quadros divertidos e emocionantes, muita música, a presença marcante de famosos e matérias especiais pelo Brasil.",
+      "start_date": "2026-12-20T17:30:00-03:00",
+      "title": "Domingão com Huck"
     },
     {
-      "desc": "Marcos Mion traz alegria ao programa de auditório com quadros animados, desafios inéditos e atrações musicais especiais.",
-      "start_date": "2026-12-20T16:15:00-03:00",
-      "title": "Caldeirão com Mion"
-    },
-    {
-      "desc": "Entre o interior do Nordeste e a metrópole de São Paulo, dois mundos aparentemente distantes se conectam em uma história sobre amor. Rosenda é uma mulher que desafia o destino para tentar reconstruir a família e reencontrar o próprio caminho.",
-      "start_date": "2026-12-20T18:40:00-03:00",
-      "title": "Lá na Minha Terra"
-    },
-    {
-      "desc": "Acompanhe os principais assuntos do dia, projetando também o que será manchete no dia seguinte. Falando sobre política, economia, consumo, serviço, esporte, polícia até comportamento e cultura.",
-      "start_date": "2026-12-20T19:25:00-03:00",
-      "title": "RBS Notícias"
-    },
-    {
-      "desc": "Bela, ginecologista e obstetra, perde a melhor amiga em acidente de carro e precisa enfrentar a dor do luto enquanto tenta cumprir a última promessa que lhe fez nos minutos finais de vida.",
-      "start_date": "2026-12-20T19:45:00-03:00",
-      "title": "Por Você"
-    },
-    {
-      "desc": "As principais notícias do Brasil e do mundo, tendo sempre em pauta atualidades, matérias de denúncia e investigação. O telejornal aborda política, economia, jornalismo internacional, esporte e a tradicional previsão do tempo.",
+      "desc": "Em forma de revista eletrônica, o programa mistura jornalismo, denúncia, esporte, humor, dramaturgia, música e ciência.",
       "start_date": "2026-12-20T20:30:00-03:00",
-      "title": "Jornal Nacional"
+      "title": "Fantástico"
     },
     {
-      "desc": "Após ser demitida, Adriana tem sua casa destruída por uma enchente que também leva seu marido. Ainda sem entender como seguir, ela vai parar em um abrigo. Lá, Adriana cruza pela primeira vez com o caminho de Pedro.",
-      "start_date": "2026-12-20T21:30:00-03:00",
-      "title": "Quem Ama Cuida"
-    },
-    {
-      "desc": "Serginho Groisman promove debates sobre temas relevantes com a participação da plateia, artistas e personalidades de diferentes áreas.",
-      "start_date": "2026-12-20T22:40:00-03:00",
-      "title": "Altas Horas"
+      "desc": "O policial de Nova York John McClane está visitando sua família no Natal. Ele participa de uma confraternização de fim de ano na sede da empresa japonesa em que a esposa trabalha. A festa é interrompida por terroristas que invadem o edifício de luxo. McClane não demora a perceber que não há ninguém para salvá-los, a não ser ele próprio.",
+      "start_date": "2026-12-20T23:35:00-03:00",
+      "title": "Duro de Matar"
     }
   ],
   "start_date": "2026-12-20"

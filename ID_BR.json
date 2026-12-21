@@ -1,178 +1,238 @@
 {
-  "end_date": "2026-12-22",
+  "end_date": "2026-12-23",
   "name": "Discovery ID",
   "provider": "tvinside.com.br",
   "epg_list": [
     {
       "desc": "",
-      "start_date": "2026-12-20T00:12:00-03:00",
-      "title": "Michael Jackson: A Faking It Special"
+      "start_date": "2026-12-21T00:05:00-03:00",
+      "title": "Desesperados pela Verdade"
     },
     {
       "desc": "",
-      "start_date": "2026-12-20T00:56:00-03:00",
-      "title": "People Magazine - A Promessa da Cura"
+      "start_date": "2026-12-21T00:49:00-03:00",
+      "title": "Seu Pior Pesadelo"
     },
     {
       "desc": "",
-      "start_date": "2026-12-20T02:24:00-03:00",
-      "title": "Confissões de Assassinos - Verdades Perturbadoras"
+      "start_date": "2026-12-21T01:33:00-03:00",
+      "title": "Mentiras Criminosas"
     },
     {
       "desc": "",
-      "start_date": "2026-12-20T06:00:00-03:00",
-      "title": "Detetive Americano com Joe Kenda"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-20T06:44:00-03:00",
-      "title": "Crimes Misteriosos - O Monstro de Denver"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-20T07:28:00-03:00",
-      "title": "Amores Tóxicos"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-20T08:51:00-03:00",
-      "title": "Mary Kay Letourneau - Faces de um Escândalo"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-20T10:16:00-03:00",
-      "title": "Assassinos do Apocalipse - Lory Daybell"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-20T11:00:00-03:00",
-      "title": "Playboy - Fama e Morte"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-20T13:12:00-03:00",
+      "start_date": "2026-12-21T02:17:00-03:00",
       "title": "People Magazine - Além da Notícia"
     },
     {
       "desc": "",
-      "start_date": "2026-12-20T15:24:00-03:00",
-      "title": "People Magazine - A Promessa da Cura"
+      "start_date": "2026-12-21T03:01:00-03:00",
+      "title": "Assassinato de uma Sexta à Noite"
     },
     {
       "desc": "",
-      "start_date": "2026-12-20T16:52:00-03:00",
-      "title": "Confissões de Assassinos - Verdades Perturbadoras"
+      "start_date": "2026-12-21T03:45:00-03:00",
+      "title": "Ainda um Mistério"
     },
     {
       "desc": "",
-      "start_date": "2026-12-20T20:32:00-03:00",
-      "title": "Férias Mortais"
+      "start_date": "2026-12-21T04:29:00-03:00",
+      "title": "Câmera Crime"
     },
     {
       "desc": "",
-      "start_date": "2026-12-20T21:16:00-03:00",
-      "title": "Letalmente Loira"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-20T22:00:00-03:00",
-      "title": "Rivalidades Fatais"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-20T22:44:00-03:00",
-      "title": "Garotas Malvadas"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-20T23:28:00-03:00",
-      "title": "As Matriarcas do Crime"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-21T00:12:00-03:00",
-      "title": "Michael Jackson: A Faking It Special"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-21T00:56:00-03:00",
-      "title": "People Magazine - A Promessa da Cura"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-21T02:24:00-03:00",
-      "title": "Confissões de Assassinos - Verdades Perturbadoras"
+      "start_date": "2026-12-21T05:13:00-03:00",
+      "title": "Sinais de um Psicopata"
     },
     {
       "desc": "",
       "start_date": "2026-12-21T06:00:00-03:00",
-      "title": "Detetive Americano com Joe Kenda"
+      "title": "Sinais de um Psicopata"
     },
     {
       "desc": "",
-      "start_date": "2026-12-21T06:44:00-03:00",
-      "title": "Crimes Misteriosos - O Monstro de Denver"
+      "start_date": "2026-12-21T06:24:00-03:00",
+      "title": "DNA Criminoso"
     },
     {
       "desc": "",
-      "start_date": "2026-12-21T07:28:00-03:00",
-      "title": "Amores Tóxicos"
+      "start_date": "2026-12-21T07:52:00-03:00",
+      "title": "Vivendo com o Inimigo"
     },
     {
       "desc": "",
-      "start_date": "2026-12-21T08:51:00-03:00",
-      "title": "Mary Kay Letourneau - Faces de um Escândalo"
+      "start_date": "2026-12-21T09:20:00-03:00",
+      "title": "Vidas Destruídas"
     },
     {
       "desc": "",
-      "start_date": "2026-12-21T10:16:00-03:00",
-      "title": "Assassinos do Apocalipse - Lory Daybell"
+      "start_date": "2026-12-21T10:48:00-03:00",
+      "title": "Emboscada"
     },
     {
       "desc": "",
-      "start_date": "2026-12-21T11:00:00-03:00",
-      "title": "Playboy - Fama e Morte"
+      "start_date": "2026-12-21T12:16:00-03:00",
+      "title": "Diabólicos - A Face Oculta do Amor"
     },
     {
       "desc": "",
-      "start_date": "2026-12-21T13:12:00-03:00",
-      "title": "People Magazine - Além da Notícia"
+      "start_date": "2026-12-21T13:44:00-03:00",
+      "title": "Casados com o Inimigo"
     },
     {
       "desc": "",
-      "start_date": "2026-12-21T15:24:00-03:00",
-      "title": "People Magazine - A Promessa da Cura"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-21T16:52:00-03:00",
-      "title": "Confissões de Assassinos - Verdades Perturbadoras"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-21T20:32:00-03:00",
-      "title": "Férias Mortais"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-21T21:16:00-03:00",
-      "title": "Letalmente Loira"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-21T22:00:00-03:00",
-      "title": "Rivalidades Fatais"
-    },
-    {
-      "desc": "",
-      "start_date": "2026-12-21T22:44:00-03:00",
+      "start_date": "2026-12-21T15:56:00-03:00",
       "title": "Garotas Malvadas"
     },
     {
       "desc": "",
-      "start_date": "2026-12-21T23:28:00-03:00",
-      "title": "As Matriarcas do Crime"
+      "start_date": "2026-12-21T18:08:00-03:00",
+      "title": "Olhos Da Lei"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-21T18:57:00-03:00",
+      "title": "Crimes que Viralizaram"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-21T20:25:00-03:00",
+      "title": "Impacto de um Crime"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-21T21:09:00-03:00",
+      "title": "Lobo em Pele de Cordeiro - Abuso de Poder"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-21T21:53:00-03:00",
+      "title": "Corpos na Água"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-21T22:37:00-03:00",
+      "title": "Assassinato de uma Sexta à Noite"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-21T23:21:00-03:00",
+      "title": "Sinais de um Psicopata"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-22T00:05:00-03:00",
+      "title": "Desesperados pela Verdade"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-22T00:49:00-03:00",
+      "title": "Seu Pior Pesadelo"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-22T01:33:00-03:00",
+      "title": "Mentiras Criminosas"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-22T02:17:00-03:00",
+      "title": "People Magazine - Além da Notícia"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-22T03:01:00-03:00",
+      "title": "Assassinato de uma Sexta à Noite"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-22T03:45:00-03:00",
+      "title": "Ainda um Mistério"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-22T04:29:00-03:00",
+      "title": "Câmera Crime"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-22T05:13:00-03:00",
+      "title": "Sinais de um Psicopata"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-22T06:00:00-03:00",
+      "title": "Sinais de um Psicopata"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-22T06:24:00-03:00",
+      "title": "DNA Criminoso"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-22T07:52:00-03:00",
+      "title": "Vivendo com o Inimigo"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-22T09:20:00-03:00",
+      "title": "Vidas Destruídas"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-22T10:48:00-03:00",
+      "title": "Emboscada"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-22T12:16:00-03:00",
+      "title": "Diabólicos - A Face Oculta do Amor"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-22T13:44:00-03:00",
+      "title": "Casados com o Inimigo"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-22T15:56:00-03:00",
+      "title": "Garotas Malvadas"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-22T18:08:00-03:00",
+      "title": "Olhos Da Lei"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-22T18:57:00-03:00",
+      "title": "Crimes que Viralizaram"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-22T20:25:00-03:00",
+      "title": "Impacto de um Crime"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-22T21:09:00-03:00",
+      "title": "Lobo em Pele de Cordeiro - Abuso de Poder"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-22T21:53:00-03:00",
+      "title": "Corpos na Água"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-22T22:37:00-03:00",
+      "title": "Assassinato de uma Sexta à Noite"
+    },
+    {
+      "desc": "",
+      "start_date": "2026-12-22T23:21:00-03:00",
+      "title": "Sinais de um Psicopata"
     }
   ],
-  "start_date": "2026-12-20"
+  "start_date": "2026-12-21"
 }

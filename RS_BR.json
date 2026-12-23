@@ -4,24 +4,29 @@
   "provider": "mi.tv",
   "epg_list": [
     {
+      "desc": "O telejornal cobre os fatos do dia e as últimas notícias da noite. Conta com a colaboração de colunistas em áreas como economia e cultura.",
+      "start_date": "2026-12-23T00:15:00-03:00",
+      "title": "Jornal da Globo"
+    },
+    {
       "desc": "Entre o interior do Nordeste e a metrópole de São Paulo, dois mundos aparentemente distantes se conectam em uma história sobre amor. Rosenda é uma mulher que desafia o destino para tentar reconstruir a família e reencontrar o próprio caminho.",
-      "start_date": "2026-12-23T00:45:00-03:00",
+      "start_date": "2026-12-23T01:05:00-03:00",
       "title": "Lá na Minha Terra"
     },
     {
       "desc": "Bela, ginecologista e obstetra, perde a melhor amiga em acidente de carro e precisa enfrentar a dor do luto enquanto tenta cumprir a última promessa que lhe fez nos minutos finais de vida.",
-      "start_date": "2026-12-23T01:25:00-03:00",
+      "start_date": "2026-12-23T01:45:00-03:00",
       "title": "Por Você"
     },
     {
       "desc": "Depois de se envolver em uma falcatrua, o malandro Valdomiro vai morar em uma pensão no subúrbio carioca. Dona Jô, proprietária do local, acredita que o rapaz tem um bom coração e decide recebê-lo como hóspede.",
-      "start_date": "2026-12-23T02:10:00-03:00",
+      "start_date": "2026-12-23T02:30:00-03:00",
       "title": "Vai que Cola"
     },
     {
-      "desc": "A aventura chega para os adolescentes Jamie e Lucy na forma de um velho misterioso, o Sr. Blunden, que oferece a sua mãe a oportunidade de se tornar a zeladora de uma casa de campo em ruínas, que dizem ser mal-assombrada.",
-      "start_date": "2026-12-23T02:50:00-03:00",
-      "title": "O Incrível Senhor Blunden"
+      "desc": "Depois de se envolver em uma falcatrua, o malandro Valdomiro vai morar em uma pensão no subúrbio carioca. Dona Jô, proprietária do local, acredita que o rapaz tem um bom coração e decide recebê-lo como hóspede.",
+      "start_date": "2026-12-23T03:15:00-03:00",
+      "title": "Vai que Cola"
     },
     {
       "desc": "Os assuntos mais importantes do Brasil e do mundo durante as primeiras horas da manhã. Voltado para o público que acorda cedo, o telejornal conta ainda com a participação de correspondentes internacionais.",
@@ -69,9 +74,9 @@
       "title": "Roque Santeiro - Edição Especial"
     },
     {
-      "desc": "Dois detetives, fingindo ser recém-casados para solucionar roubos recentes em festas de fim de ano, acabam sendo contagiados pelo espírito natalino enquanto vigiam o principal suspeito.",
+      "desc": "Melodias clássicas de Natal e canções pop modernas contam a história de uma jovem com uma responsabilidade inimaginável, um jovem dividido entre o amor e a honra e um rei ciumento.",
       "start_date": "2026-12-23T15:25:00-03:00",
-      "title": "Vigiando o Papai Noel"
+      "title": "A Jornada para Belém"
     },
     {
       "desc": "As principais notícias do dia no Rio Grande do Sul.",
@@ -109,14 +114,9 @@
       "title": "Quem Ama Cuida"
     },
     {
-      "desc": "Gerações, estilos, trajetórias distintas se encontram em torno de uma paixão em comum: música sertaneja. Consolidado como uma vitrine da força feminina do sertanejo nacional, o projeto celebra diferentes gerações e a pluralidade das artistas que ajudam a construir e renovar o gênero no Brasil.",
+      "desc": "Ao lado de Daniel, Iza, Alexandre Pires e Maria Bethânia, Roberto Carlos recebe artistas de diferentes estilos, renovando uma tradição que há décadas acompanha as festas de dezembro.",
       "start_date": "2026-12-23T22:40:00-03:00",
-      "title": "AMIGAS"
-    },
-    {
-      "desc": "O telejornal cobre os fatos do dia e as últimas notícias da noite. Conta com a colaboração de colunistas em áreas como economia e cultura.",
-      "start_date": "2026-12-23T23:55:00-03:00",
-      "title": "Jornal da Globo"
+      "title": "Roberto Carlos Especial - Saber Viver"
     }
   ],
   "start_date": "2026-12-23"

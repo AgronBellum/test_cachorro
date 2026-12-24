@@ -4,34 +4,29 @@
   "provider": "mi.tv",
   "epg_list": [
     {
-      "desc": "O telejornal cobre os fatos do dia e as últimas notícias da noite. Conta com a colaboração de colunistas em áreas como economia e cultura.",
-      "start_date": "2026-12-24T00:15:00-03:00",
-      "title": "Jornal da Globo"
+      "desc": "Acompanhe a tradicional Missa do Galo na Catedral Metropolitana de São Sebastião, no Rio de Janeiro.",
+      "start_date": "2026-12-24T00:00:00-03:00",
+      "title": "Missa do Galo"
     },
     {
       "desc": "Entre o interior do Nordeste e a metrópole de São Paulo, dois mundos aparentemente distantes se conectam em uma história sobre amor. Rosenda é uma mulher que desafia o destino para tentar reconstruir a família e reencontrar o próprio caminho.",
-      "start_date": "2026-12-24T01:05:00-03:00",
+      "start_date": "2026-12-24T01:40:00-03:00",
       "title": "Lá na Minha Terra"
     },
     {
       "desc": "Bela, ginecologista e obstetra, perde a melhor amiga em acidente de carro e precisa enfrentar a dor do luto enquanto tenta cumprir a última promessa que lhe fez nos minutos finais de vida.",
-      "start_date": "2026-12-24T01:45:00-03:00",
+      "start_date": "2026-12-24T02:20:00-03:00",
       "title": "Por Você"
     },
     {
-      "desc": "Depois de se envolver em uma falcatrua, o malandro Valdomiro vai morar em uma pensão no subúrbio carioca. Dona Jô, proprietária do local, acredita que o rapaz tem um bom coração e decide recebê-lo como hóspede.",
-      "start_date": "2026-12-24T02:30:00-03:00",
-      "title": "Vai que Cola"
+      "desc": "Quando uma mãe solteira e seu filho adolescente chegam a uma encruzilhada durante o Natal, ela precisa aprender a deixá-lo seguir seu próprio caminho para que ele possa florescer, enquanto descobre a cura para o seu próprio coração de maneiras inesperadas.",
+      "start_date": "2026-12-24T03:05:00-03:00",
+      "title": "Uma Jornada de Natal"
     },
     {
-      "desc": "Depois de se envolver em uma falcatrua, o malandro Valdomiro vai morar em uma pensão no subúrbio carioca. Dona Jô, proprietária do local, acredita que o rapaz tem um bom coração e decide recebê-lo como hóspede.",
-      "start_date": "2026-12-24T03:15:00-03:00",
-      "title": "Vai que Cola"
-    },
-    {
-      "desc": "Os assuntos mais importantes do Brasil e do mundo durante as primeiras horas da manhã. Voltado para o público que acorda cedo, o telejornal conta ainda com a participação de correspondentes internacionais.",
-      "start_date": "2026-12-24T04:00:00-03:00",
-      "title": "Hora 1"
+      "desc": "Após resolverem suas diferenças, Brad e Dusty precisam lidar com uma nova situação complicada: a súbita aparição de seus pais, que possuem comportamentos bem diferentes.",
+      "start_date": "2026-12-24T04:30:00-03:00",
+      "title": "Pai em Dose Dupla 2"
     },
     {
       "desc": "As primeiras notícias locais das manhãs e repercussões sobre os fatos mais importantes do dia estão no programa, que traz ainda orientações de trânsito.",
@@ -74,9 +69,9 @@
       "title": "Roque Santeiro - Edição Especial"
     },
     {
-      "desc": "Melodias clássicas de Natal e canções pop modernas contam a história de uma jovem com uma responsabilidade inimaginável, um jovem dividido entre o amor e a honra e um rei ciumento.",
+      "desc": "Um casal finge que herdou uma fortuna para que seus filhos venham para casa para o natal. Mas eles se veem em problemas quando precisam fingir um estilo de vida luxuoso.",
       "start_date": "2026-12-24T15:25:00-03:00",
-      "title": "A Jornada para Belém"
+      "title": "O Preço da Família"
     },
     {
       "desc": "As principais notícias do dia no Rio Grande do Sul.",
@@ -114,9 +109,9 @@
       "title": "Quem Ama Cuida"
     },
     {
-      "desc": "Ao lado de Daniel, Iza, Alexandre Pires e Maria Bethânia, Roberto Carlos recebe artistas de diferentes estilos, renovando uma tradição que há décadas acompanha as festas de dezembro.",
+      "desc": "Uma atração natalina concebida especialmente para a data e gravada no Natal Luz de Gramado. Fábio Jr. e Roupa Nova dividem o palco e revisitam sucessos que atravessaram décadas e ajudaram a embalar histórias da teledramaturgia da Globo, em um espetáculo que aproxima canções, televisão e a atmosfera das celebrações de fim de ano.",
       "start_date": "2026-12-24T22:40:00-03:00",
-      "title": "Roberto Carlos Especial - Saber Viver"
+      "title": "Noite de Natal com Fábio Jr. e Roupa Nova"
     }
   ],
   "start_date": "2026-12-24"

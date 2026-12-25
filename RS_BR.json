@@ -4,24 +4,29 @@
   "provider": "mi.tv",
   "epg_list": [
     {
-      "desc": "Acompanhe a tradicional Missa do Galo na Catedral Metropolitana de São Sebastião, no Rio de Janeiro.",
-      "start_date": "2026-12-25T00:00:00-03:00",
-      "title": "Missa do Galo"
+      "desc": "O telejornal cobre os fatos do dia e as últimas notícias da noite. Conta com a colaboração de colunistas em áreas como economia e cultura.",
+      "start_date": "2026-12-25T00:50:00-03:00",
+      "title": "Jornal da Globo"
+    },
+    {
+      "desc": "Destaques das principais rodadas da maior liga de futebol americano do mundo.",
+      "start_date": "2026-12-25T01:40:00-03:00",
+      "title": "Radar NFL"
     },
     {
       "desc": "Lourdes enfrenta Almerindo por causa de seu relacionamento com Daniel e defende Ismália. Rosenda reúne Brícia, Damaso e Dodô e revela que Severino está vivo, mudou de nome e constituiu outra família em São Paulo.",
-      "start_date": "2026-12-25T01:40:00-03:00",
+      "start_date": "2026-12-25T01:45:00-03:00",
       "title": "Lá na Minha Terra"
     },
     {
       "desc": "Aroldo provoca Peixe e os dois se enfrentam. Dalila tem um mau pressentimento em relação a Peixe. Bela, Lucas e Juarez vão atrás de Peixe. Francisco e Manoel têm uma conversa franca. Peixe teme se tornar um pai parecido com Aroldo.",
-      "start_date": "2026-12-25T02:20:00-03:00",
+      "start_date": "2026-12-25T02:25:00-03:00",
       "title": "Por Você"
     },
     {
-      "desc": "Quando uma mãe solteira e seu filho adolescente chegam a uma encruzilhada durante o Natal, ela precisa aprender a deixá-lo seguir seu próprio caminho para que ele possa florescer, enquanto descobre a cura para o seu próprio coração de maneiras inesperadas.",
-      "start_date": "2026-12-25T03:05:00-03:00",
-      "title": "Uma Jornada de Natal"
+      "desc": "Os planos de Brad e Kate de viajar para um local exótico no Natal não saem como o esperado e o casal acaba passando o feriado visitando parentes. Enquanto Brad conta as horas para se livrar de familiares aparentemente malucos, Kate começa a ponderar suas escolhas e não acredita que sua família seja tão doida.",
+      "start_date": "2026-12-25T03:10:00-03:00",
+      "title": "Surpresas do Amor"
     },
     {
       "desc": "Após resolverem suas diferenças, Brad e Dusty precisam lidar com uma nova situação complicada: a súbita aparição de seus pais, que possuem comportamentos bem diferentes.",
@@ -29,13 +34,23 @@
       "title": "Pai em Dose Dupla 2"
     },
     {
-      "desc": "As primeiras notícias locais das manhãs e repercussões sobre os fatos mais importantes do dia estão no programa, que traz ainda orientações de trânsito.",
-      "start_date": "2026-12-25T06:00:00-03:00",
-      "title": "Bom Dia Rio Grande"
+      "desc": "Após anos de encontros desastrosos procurando pelo par ideal, Charlotte se apaixona pelo homem perfeito, Kevin. O problema é a mãe dele, que, depois de ser demitida do cargo de âncora de um jornal de rede nacional, decide se dedicar à tarefa de atrapalhar o casal com medo de perder mais uma coisa importante de sua vida.",
+      "start_date": "2026-12-25T04:30:00-03:00",
+      "title": "A Sogra"
+    },
+    {
+      "desc": "Nada parece dar certo para a jovem Kate, uma londrina frustrada que trabalha como elfa em uma loja de Natal o ano todo. No entanto, as coisas logo mudam para melhor quando ela conhece Tom, um rapaz encantador que parece bom demais para ser verdade. À medida que a cidade entra no espírito da época mais maravilhosa do ano, a crescente atração de Tom e Kate se transforma no melhor presente de todos: um romance de Natal.",
+      "start_date": "2026-12-25T06:05:00-03:00",
+      "title": "Uma Segunda Chance para Amar"
+    },
+    {
+      "desc": "Cantora de funk do momento Mileny se envolve com o violinista Dante. O casal enfrenta uma prova de fogo no primeiro Natal que passam juntos com suas famílias de universos muito distintos.",
+      "start_date": "2026-12-25T07:20:00-03:00",
+      "title": "Ritmo de Natal"
     },
     {
       "desc": "A cobertura de notícias do Brasil e do mundo com comentários sobre política, economia, esportes e gastronomia.",
-      "start_date": "2026-12-25T08:30:00-03:00",
+      "start_date": "2026-12-25T08:20:00-03:00",
       "title": "Bom Dia Brasil"
     },
     {
@@ -69,9 +84,9 @@
       "title": "Roque Santeiro - Edição Especial"
     },
     {
-      "desc": "Um casal finge que herdou uma fortuna para que seus filhos venham para casa para o natal. Mas eles se veem em problemas quando precisam fingir um estilo de vida luxuoso.",
+      "desc": "Jake Doyle, uma criança de 10 anos vivendo em Chicago nos anos 1980, sonha em ter o mais novo sistema de videogame. Ele decide consegui-lo sozinho depois que seus pais se recusam a comprar o aparelho caro.",
       "start_date": "2026-12-25T15:25:00-03:00",
-      "title": "O Preço da Família"
+      "title": "Natal em 8 Bits"
     },
     {
       "desc": "As principais notícias do dia no Rio Grande do Sul.",
@@ -109,9 +124,14 @@
       "title": "Quem Ama Cuida"
     },
     {
-      "desc": "Uma atração natalina concebida especialmente para a data e gravada no Natal Luz de Gramado. Fábio Jr. e Roupa Nova dividem o palco e revisitam sucessos que atravessaram décadas e ajudaram a embalar histórias da teledramaturgia da Globo, em um espetáculo que aproxima canções, televisão e a atmosfera das celebrações de fim de ano.",
+      "desc": "As vivências do passado da família de Paulo Vieira. Descontraídas, emocionantes e cheias de confusão, as histórias são baseadas em fatos e contam as aventuras e enrascadas que surgem da parceria dessa dupla de amigos.",
       "start_date": "2026-12-25T22:40:00-03:00",
-      "title": "Noite de Natal com Fábio Jr. e Roupa Nova"
+      "title": "Pablo & Luisão - Especial de Natal"
+    },
+    {
+      "desc": "O lendário Buzz Lightyear e sua tripulação cumprem a missão mais difícil de todas até agora. Eles devem aprender a trabalhar juntos para escaparem do malvado Zurg e de seu exército de robôs.",
+      "start_date": "2026-12-25T23:15:00-03:00",
+      "title": "Lightyear"
     }
   ],
   "start_date": "2026-12-25"

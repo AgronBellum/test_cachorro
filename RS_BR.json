@@ -4,24 +4,19 @@
   "provider": "mi.tv",
   "epg_list": [
     {
-      "desc": "Em 1970, Freddie Mercury, Brian May, Roger Taylor e John Deacon formam o Queen, desafiando estereótipos e convenções para revolucionar o rock 'n' roll com grandes sucessos. Quando o estilo de vida agitado, os excessos e a carreira solo de Mercury fogem do controle, a banda precisa lidar com o peso da fama antes de se reunir para protagonizar o memorável show beneficente Live Aid.",
-      "start_date": "2026-12-27T00:30:00-03:00",
-      "title": "Bohemian Rhapsody"
+      "desc": "Dong-Chul deixou a vida de gângster para viver em paz em Seul com sua mulher, Ji-Soo. Mas um dia ele chega em casa e encontra o apartamento devastado e percebe que sua esposa foi sequestrada por uma rede de tráfico humano. Assim, o homem é forçado a voltar ao submundo do crime, agindo com violência para libertar sua amada.",
+      "start_date": "2026-12-27T00:20:00-03:00",
+      "title": "Desejo de Justiça"
     },
     {
-      "desc": "Lourdes enfrenta Almerindo por causa de seu relacionamento com Daniel e defende Ismália. Rosenda reúne Brícia, Damaso e Dodô e revela que Severino está vivo, mudou de nome e constituiu outra família em São Paulo.",
-      "start_date": "2026-12-27T02:20:00-03:00",
-      "title": "Lá na Minha Terra"
+      "desc": "Disfarçado de humano, o assassino conhecido como o Exterminador viaja de 2029 a 1984 para matar Sarah Connor. Enviado para proteger Sarah está Kyle Reese, que divulga a chegada do Skynet, um sistema de inteligência artificial que detonará um holocausto nuclear. Sarah é o alvo porque a Skynet sabe que seu futuro filho comandará a luta contra eles. Com o implacável Exterminador os perseguindo, Sarah e Kyle tentam sobreviver.",
+      "start_date": "2026-12-27T02:10:00-03:00",
+      "title": "O Exterminador do Futuro"
     },
     {
-      "desc": "Aroldo provoca Peixe e os dois se enfrentam. Dalila tem um mau pressentimento em relação a Peixe. Bela, Lucas e Juarez vão atrás de Peixe. Francisco e Manoel têm uma conversa franca. Peixe teme se tornar um pai parecido com Aroldo.",
-      "start_date": "2026-12-27T03:00:00-03:00",
-      "title": "Por Você"
-    },
-    {
-      "desc": "Um menino de nove anos perde seu pai no atentado de 11 de setembro em Nova York. Ele encontra uma chave em sua casa e acredita ser uma mensagem de seu pai. O garoto parte em uma jornada pela cidade para encontrar a fechadura que se abre com a chave.",
-      "start_date": "2026-12-27T03:45:00-03:00",
-      "title": "Tão Forte e Tão Perto"
+      "desc": "Os assuntos mais importantes do Brasil e do mundo durante as primeiras horas da manhã. Voltado para o público que acorda cedo, o telejornal conta ainda com a participação de correspondentes internacionais.",
+      "start_date": "2026-12-27T04:00:00-03:00",
+      "title": "Hora 1"
     },
     {
       "desc": "Acompanhe a celebração da santa missa em João Pessoa.",
@@ -29,94 +24,64 @@
       "title": "Santa Missa"
     },
     {
-      "desc": "As principais notícias sobre o agronegócio, os índices do setor agrícola e informações sobre a vida no campo, além de reportagens especiais.",
-      "start_date": "2026-12-27T06:00:00-03:00",
-      "title": "Globo Rural"
-    },
-    {
-      "desc": "As principais notícias do Brasil para começar o final de semana bem-informado.",
-      "start_date": "2026-12-27T06:50:00-03:00",
-      "title": "Bom Dia Sábado"
-    },
-    {
-      "desc": "Informações e reportagens de grande interesse para empreendedores, pequenos e médios empresários.",
-      "start_date": "2026-12-27T07:50:00-03:00",
-      "title": "Pequenas Empresas & Grandes Negócios"
+      "desc": "O programa apresenta reportagens especiais sobre atualidades, saúde, ciência, natureza e muita aventura, com destinos exóticos do Brasil e do mundo.",
+      "start_date": "2026-12-27T06:40:00-03:00",
+      "title": "Globo Repórter"
     },
     {
       "desc": "Uma atração democrática, que aborda as diversas áreas da cultura gaúcha e apresenta quadros de turismo, gastronomia e informações do agronegócio.",
-      "start_date": "2026-12-27T08:30:00-03:00",
+      "start_date": "2026-12-27T07:30:00-03:00",
       "title": "Galpão Crioulo"
     },
     {
-      "desc": "A equipe do programa discute e comenta assuntos que são comuns a todas as famílias. O que está sendo falado na imprensa, o que se fala nas ruas e, é claro, dentro de casa.",
-      "start_date": "2026-12-27T09:00:00-03:00",
-      "title": "É de Casa"
+      "desc": "A revista eletrônica do setor automotivo apresenta as últimas notícias sobre automóveis, nacionais e importados, além de lançamentos, segredos, curiosidades, comparativos e testes.",
+      "start_date": "2026-12-27T08:00:00-03:00",
+      "title": "AutoEsporte"
     },
     {
-      "desc": "As últimas notícias, prestação de serviço, campanhas comunitárias e informações necessárias para o dia a dia dos gaúchos, como trânsito e previsão do tempo no estado.",
-      "start_date": "2026-12-27T11:45:00-03:00",
-      "title": "Jornal do Almoço"
+      "desc": "As principais notícias sobre o agronegócio, os índices do setor agrícola e informações sobre a vida no campo, além de reportagens especiais.",
+      "start_date": "2026-12-27T08:35:00-03:00",
+      "title": "Globo Rural"
     },
     {
-      "desc": "As últimas notícias dos principais eventos do mundo esportivo, com foco nos times do estado.",
-      "start_date": "2026-12-27T13:00:00-03:00",
-      "title": "Globo Esporte RS"
+      "desc": "Daniel abre a porteira de sua fazenda para receber grandes astros da música sertaneja. Juntos, eles relembram suas trajetórias, falam sobre suas inspirações e se deixam levar pelas modas de viola.",
+      "start_date": "2026-12-27T10:15:00-03:00",
+      "title": "Viver Sertanejo"
     },
     {
-      "desc": "As principais notícias do dia a dia e temas de interesse geral no Brasil e no mundo, além de reportagens e séries especiais.",
-      "start_date": "2026-12-27T13:25:00-03:00",
-      "title": "Jornal Hoje"
+      "desc": "Tudo o que rolou durante a semana nos esportes e os gols pelo mundo afora. Entrevistas, reportagens sobre ciência esportiva e personagens históricos também fazem parte da atração.",
+      "start_date": "2026-12-27T11:15:00-03:00",
+      "title": "Esporte Espetacular"
     },
     {
-      "desc": "Em Asa Branca, moradores vivem em função dos supostos milagres de Roque Santeiro, que teria morrido como mártir. O falso santo, porém, reaparece em carne e osso 17 anos depois, ameaçando o poder e a riqueza das autoridades locais.",
-      "start_date": "2026-12-27T14:10:00-03:00",
-      "title": "Roque Santeiro - Edição Especial"
+      "desc": "Filmes de diferentes gêneros, que marcaram época na cultura mundial.",
+      "start_date": "2026-12-27T12:30:00-03:00",
+      "title": "Temperatura Máxima"
     },
     {
-      "desc": "De uma forma leve e divertida, muito entretenimento e informação a partir de personagens inspiradores em assuntos como cultura, bem-estar, lazer, música, viagem, gastronomia e sustentabilidade.",
-      "start_date": "2026-12-27T14:40:00-03:00",
-      "title": "Baita Sábado"
+      "desc": "O programa apresenta a grande final da segunda temporada do \"Show em Família\", com duas famílias na disputa pelo título de mais musical do Brasil e um carro zero-quilômetro. Para avaliar as apresentações e ajudar a escolher os campeões, Eliana recebe um júri especial formado por Simaria, Viviane Araujo, Reynaldo Gianecchini e Milton Cunha.",
+      "start_date": "2026-12-27T15:20:00-03:00",
+      "title": "Em Família com Eliana"
     },
     {
-      "desc": "Uma experiência que resgata o valor dos encontros. Porque existem momentos que não se medem pelo relógio, mas pelo estalo da lenha e pelo aroma da carne na brasa.",
-      "start_date": "2026-12-27T16:00:00-03:00",
-      "title": "Tempo Bueno"
+      "desc": "A turnê celebra os mais de 40 anos de carreira da eterna rainha dos baixinhos, marca a aposentadoria da icônica nave espacial e a despedida da loira dos palcos. A apresentação percorre diferentes fases da trajetória de Xuxa e leva para a televisão o espetáculo que acontece no Maracanã, reunindo milhares de fãs.",
+      "start_date": "2026-12-27T16:30:00-03:00",
+      "title": "Xuxa - O Último Voo da Nave"
     },
     {
-      "desc": "Marcos Mion traz alegria ao programa de auditório com quadros animados, desafios inéditos e atrações musicais especiais.",
-      "start_date": "2026-12-27T16:15:00-03:00",
-      "title": "Caldeirão com Mion"
+      "desc": "Todo final de semana, Luciano Huck oferece o melhor do entretenimento, com quadros divertidos e emocionantes, muita música, a presença marcante de famosos e matérias especiais pelo Brasil.",
+      "start_date": "2026-12-27T17:30:00-03:00",
+      "title": "Domingão com Huck"
     },
     {
-      "desc": "Lourdes enfrenta Almerindo por causa de seu relacionamento com Daniel e defende Ismália. Rosenda reúne Brícia, Damaso e Dodô e revela que Severino está vivo, mudou de nome e constituiu outra família em São Paulo.",
-      "start_date": "2026-12-27T18:40:00-03:00",
-      "title": "Lá na Minha Terra"
-    },
-    {
-      "desc": "Acompanhe os principais assuntos do dia, projetando também o que será manchete no dia seguinte. Falando sobre política, economia, consumo, serviço, esporte, polícia até comportamento e cultura.",
-      "start_date": "2026-12-27T19:25:00-03:00",
-      "title": "RBS Notícias"
-    },
-    {
-      "desc": "Aroldo provoca Peixe e os dois se enfrentam. Dalila tem um mau pressentimento em relação a Peixe. Bela, Lucas e Juarez vão atrás de Peixe. Francisco e Manoel têm uma conversa franca. Peixe teme se tornar um pai parecido com Aroldo.",
-      "start_date": "2026-12-27T19:45:00-03:00",
-      "title": "Por Você"
-    },
-    {
-      "desc": "As principais notícias do Brasil e do mundo, tendo sempre em pauta atualidades, matérias de denúncia e investigação. O telejornal aborda política, economia, jornalismo internacional, esporte e a tradicional previsão do tempo.",
+      "desc": "Em forma de revista eletrônica, o programa mistura jornalismo, denúncia, esporte, humor, dramaturgia, música e ciência.",
       "start_date": "2026-12-27T20:30:00-03:00",
-      "title": "Jornal Nacional"
+      "title": "Fantástico"
     },
     {
-      "desc": "Ademir cede à imposição de Dora e concorda em esquecer o processo que poderia incriminar André. Nicolau conta a Adriana sobre o término de Lyris e Ulisses. César acha que Rafael não está sendo muito verdadeiro.",
-      "start_date": "2026-12-27T21:30:00-03:00",
-      "title": "Quem Ama Cuida"
-    },
-    {
-      "desc": "Serginho Groisman promove debates sobre temas relevantes com a participação da plateia, artistas e personalidades de diferentes áreas.",
-      "start_date": "2026-12-27T22:40:00-03:00",
-      "title": "Altas Horas"
+      "desc": "",
+      "start_date": "2026-12-27T23:30:00-03:00",
+      "title": "Retrospectiva RBS 2026"
     }
   ],
   "start_date": "2026-12-27"

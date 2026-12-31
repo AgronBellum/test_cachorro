@@ -4,29 +4,34 @@
   "provider": "mi.tv",
   "epg_list": [
     {
-      "desc": "O telejornal cobre os fatos do dia e as últimas notícias da noite. Conta com a colaboração de colunistas em áreas como economia e cultura.",
-      "start_date": "2026-12-31T00:45:00-03:00",
-      "title": "Jornal da Globo"
+      "desc": "Queima de fogos ao vivo da Praia de Copacabana.",
+      "start_date": "2026-12-31T00:00:00-03:00",
+      "title": "Queima de Fogos"
+    },
+    {
+      "desc": "Direto da Praia de Copacabana, no Rio de Janeiro, um palco preparado para receber 2027.",
+      "start_date": "2026-12-31T00:15:00-03:00",
+      "title": "Show da Virada"
     },
     {
       "desc": "Entre o interior do Nordeste e a metrópole de São Paulo, dois mundos aparentemente distantes se conectam em uma história sobre amor. Rosenda é uma mulher que desafia o destino para tentar reconstruir a família e reencontrar o próprio caminho.",
-      "start_date": "2026-12-31T01:35:00-03:00",
+      "start_date": "2026-12-31T02:15:00-03:00",
       "title": "Lá na Minha Terra"
     },
     {
       "desc": "Aroldo provoca Peixe e os dois se enfrentam. Dalila tem um mau pressentimento em relação a Peixe. Bela, Lucas e Juarez vão atrás de Peixe. Francisco e Manoel têm uma conversa franca. Peixe teme se tornar um pai parecido com Aroldo.",
-      "start_date": "2026-12-31T02:15:00-03:00",
+      "start_date": "2026-12-31T02:55:00-03:00",
       "title": "Por Você"
     },
     {
-      "desc": "Depois de se envolver em uma falcatrua, o malandro Valdomiro vai morar em uma pensão no subúrbio carioca. Dona Jô, proprietária do local, acredita que o rapaz tem um bom coração e decide recebê-lo como hóspede.",
-      "start_date": "2026-12-31T03:00:00-03:00",
-      "title": "Vai que Cola"
+      "desc": "Os pedidos de noivado de ambos são um fracasso, e os eternos românticos Margot e Griffin dão por si juntos na véspera de Ano Novo, após uma série de eventos fatídicos. Acreditando ambos no amor verdadeiro, eles lançam-se em uma aventura mágica.",
+      "start_date": "2026-12-31T03:40:00-03:00",
+      "title": "Destinos Traçados"
     },
     {
-      "desc": "Os assuntos mais importantes do Brasil e do mundo durante as primeiras horas da manhã. Voltado para o público que acorda cedo, o telejornal conta ainda com a participação de correspondentes internacionais.",
-      "start_date": "2026-12-31T04:00:00-03:00",
-      "title": "Hora 1"
+      "desc": "Fernanda, de 39 anos, trabalha organizando casamentos. A grande ironia é que ela é solteira. A produtora lida com os mais diversos tipos de homem e reserva grande parte do seu tempo à procura do par perfeito.",
+      "start_date": "2026-12-31T05:15:00-03:00",
+      "title": "Os Homens São de Marte... E É pra Lá que Eu Vou!"
     },
     {
       "desc": "As primeiras notícias locais das manhãs e repercussões sobre os fatos mais importantes do dia estão no programa, que traz ainda orientações de trânsito.",
@@ -34,18 +39,23 @@
       "title": "Bom Dia Rio Grande"
     },
     {
+      "desc": "Centésima primeira edição da maratona mais popular do Brasil, realizada na cidade de São Paulo, SP.",
+      "start_date": "2026-12-31T07:30:00-03:00",
+      "title": "Corrida de São Silvestre 2026"
+    },
+    {
       "desc": "A cobertura de notícias do Brasil e do mundo com comentários sobre política, economia, esportes e gastronomia.",
-      "start_date": "2026-12-31T08:30:00-03:00",
+      "start_date": "2026-12-31T09:00:00-03:00",
       "title": "Bom Dia Brasil"
     },
     {
       "desc": "O programa é uma mistura de jornalismo, informação, humor e música. Com a participação de comentaristas, jornalistas e convidados especiais, os assuntos são abordados em um formato de bate-papo.",
-      "start_date": "2026-12-31T09:30:00-03:00",
+      "start_date": "2026-12-31T09:50:00-03:00",
       "title": "Encontro com Patrícia Poeta"
     },
     {
       "desc": "Com ótimo humor e dinamismo, Ana Maria Braga fala de culinária, artesanato, saúde, comportamento e muitos outros assuntos do dia a dia.",
-      "start_date": "2026-12-31T10:35:00-03:00",
+      "start_date": "2026-12-31T10:45:00-03:00",
       "title": "Mais Você"
     },
     {
@@ -69,18 +79,18 @@
       "title": "Roque Santeiro - Edição Especial"
     },
     {
-      "desc": "É o auge da temporada de formatura, mas Mandy Yang, aluna do ensino médio, está de olho em um objetivo maior: estudar em Harvard.",
-      "start_date": "2026-12-31T15:30:00-03:00",
-      "title": "Um Pacto de Amizade"
+      "desc": "Luca vive aventuras com seu novo melhor amigo, mas a diversão é ameaçada por um segredo: seu amigo é um monstro marinho de outro mundo que fica abaixo da superfície da água.",
+      "start_date": "2026-12-31T15:40:00-03:00",
+      "title": "Luca"
     },
     {
       "desc": "As principais notícias do dia no Rio Grande do Sul.",
-      "start_date": "2026-12-31T16:55:00-03:00",
+      "start_date": "2026-12-31T17:00:00-03:00",
       "title": "Boletim RBS Notícias"
     },
     {
       "desc": "Maria da Paz é uma jovem humilde que vem de uma família de justiceiros profissionais e se apaixona por um membro do clã rival nos negócios, o advogado Amadeu. A violência e a sede por vingança das famílias travam este grande amor.",
-      "start_date": "2026-12-31T17:05:00-03:00",
+      "start_date": "2026-12-31T17:10:00-03:00",
       "title": "Vale a Pena Ver de Novo - A Dona do Pedaço"
     },
     {
@@ -105,13 +115,18 @@
     },
     {
       "desc": "Ademir cede à imposição de Dora e concorda em esquecer o processo que poderia incriminar André. Nicolau conta a Adriana sobre o término de Lyris e Ulisses. César acha que Rafael não está sendo muito verdadeiro.",
-      "start_date": "2026-12-31T21:30:00-03:00",
+      "start_date": "2026-12-31T21:20:00-03:00",
       "title": "Quem Ama Cuida"
     },
     {
-      "desc": "Os principais acontecimentos que marcaram o Brasil e o mundo em 2026.",
-      "start_date": "2026-12-31T22:40:00-03:00",
-      "title": "Retrospectiva 2026"
+      "desc": "Direto da Praia de Copacabana, no Rio de Janeiro, um palco preparado para receber 2027.",
+      "start_date": "2026-12-31T22:30:00-03:00",
+      "title": "Show da Virada"
+    },
+    {
+      "desc": "Um resumo com as principais notícias da virada de 2026 para 2027.",
+      "start_date": "2026-12-31T23:50:00-03:00",
+      "title": "Giro Jornalismo"
     }
   ],
   "start_date": "2026-12-31"

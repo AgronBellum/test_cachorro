@@ -1,128 +1,123 @@
 {
-  "end_date": "2027-01-01",
+  "end_date": "2027-01-02",
   "name": "Globo RBS TV POA",
   "provider": "mi.tv",
   "epg_list": [
     {
-      "desc": "O telejornal cobre os fatos do dia e as últimas notícias da noite. Conta com a colaboração de colunistas em áreas como economia e cultura.",
-      "start_date": "2027-01-01T00:45:00-03:00",
-      "title": "Jornal da Globo"
-    },
-    {
-      "desc": "Destaques das principais rodadas da maior liga de futebol americano do mundo.",
-      "start_date": "2027-01-01T01:35:00-03:00",
-      "title": "Radar NFL"
+      "desc": "Dois jovens se recuperando de separações ruins se conectam durante um dia agitado no sul de Londres.",
+      "start_date": "2027-01-02T00:15:00-03:00",
+      "title": "Rye Lane - Um Amor Inesperado"
     },
     {
       "desc": "Entre o interior do Nordeste e a metrópole de São Paulo, dois mundos aparentemente distantes se conectam em uma história sobre amor. Rosenda é uma mulher que desafia o destino para tentar reconstruir a família e reencontrar o próprio caminho.",
-      "start_date": "2027-01-01T01:40:00-03:00",
+      "start_date": "2027-01-02T02:05:00-03:00",
       "title": "Lá na Minha Terra"
     },
     {
       "desc": "Bela, ginecologista e obstetra, perde a melhor amiga em acidente de carro e precisa enfrentar a dor do luto enquanto tenta cumprir a última promessa que lhe fez nos minutos finais de vida.",
-      "start_date": "2027-01-01T02:20:00-03:00",
+      "start_date": "2027-01-02T02:45:00-03:00",
       "title": "Por Você"
     },
     {
-      "desc": "Ademar é sócio de uma empresa de segurança particular que presta serviço para uma grande construtora de São Paulo. Quando seu sócio Teixeira desaparece, ele começa uma investigação e, com Joana, mulher de Teixeira, percebe que o amigo estava envolvido em um esquema criminoso. A incansável busca de Ademar pela verdade é marcada por sonhos premonitórios assustadores.",
-      "start_date": "2027-01-01T03:05:00-03:00",
-      "title": "Dente por Dente"
+      "desc": "José vai para o Rio de Janeiro cuidar de assuntos de seu falecido pai, Machado, o líder da banda de rock Capa Preta. O homem foi cremado e queria que suas cinzas fossem espalhadas em seu lugar favorito, mas José não faz ideia de onde seja esse lugar, já que foi abandonado pelo pai ainda criança. Tudo muda quando ele conhece Kat, sua vizinha que também perdeu o pai. Os dois embarcam em uma jornada de cura e perdão enquanto o fantasma de Machado aparece para tentar guiar o filho.",
+      "start_date": "2027-01-02T03:25:00-03:00",
+      "title": "De Pai para Filho"
     },
     {
-      "desc": "Em 1979, Sidney Magal, um dos artistas mais populares e celebrados do país, segue a rotina de ensaios e compromissos em Salvador. Durante um programa de TV, ele conhece a deslumbrante Magali e se apaixona de forma inédita e avassaladora. Para conquistá-la, ele precisa vencer a resistência de Jean Pierre, seu empresário passional, além da desconfiança da família, amigos e da própria Magali.",
-      "start_date": "2027-01-01T04:25:00-03:00",
-      "title": "Meu Sangue Ferve por Você"
+      "desc": "Tino e Jane são salvos da falência pela inesperada herança do Tio Olavinho. O problema é que o testamento traz um pedido incomum: o ricaço deseja que suas cinzas sejam lançadas no Grand Canyon. Aproveitando a viagem, o casal resolve dar uma esticadinha em Las Vegas. Entretanto, Tino se empolga com a jogatina de um cassino e perde todo o dinheiro da herança na mesa de pôquer. Para piorar, ainda fica devendo US$ 10 milhões a um capanga da máfia mexicana, que deseja receber o dinheiro a todo custo.",
+      "start_date": "2027-01-02T04:35:00-03:00",
+      "title": "Até que a Sorte nos Separe 2"
     },
     {
-      "desc": "Fernanda, de 39 anos, trabalha organizando casamentos. A grande ironia é que ela é solteira. A produtora lida com os mais diversos tipos de homem e reserva grande parte do seu tempo à procura do par perfeito.",
-      "start_date": "2027-01-01T05:15:00-03:00",
-      "title": "Os Homens São de Marte... E É pra Lá que Eu Vou!"
+      "desc": "As principais notícias sobre o agronegócio, os índices do setor agrícola e informações sobre a vida no campo, além de reportagens especiais.",
+      "start_date": "2027-01-02T06:00:00-03:00",
+      "title": "Globo Rural"
     },
     {
-      "desc": "A funkeira Kellen é cancelada devido a um vídeo onde ela é vista destratando seus fãs. Reflexiva e, no fundo do poço, decide voltar às suas origens e conta com o apoio de sua família para recuperar-se.",
-      "start_date": "2027-01-01T06:50:00-03:00",
-      "title": "Barraco de Família"
+      "desc": "As principais notícias do Brasil para começar o final de semana bem-informado.",
+      "start_date": "2027-01-02T06:50:00-03:00",
+      "title": "Bom Dia Sábado"
     },
     {
-      "desc": "A cobertura de notícias do Brasil e do mundo com comentários sobre política, economia, esportes e gastronomia.",
-      "start_date": "2027-01-01T08:20:00-03:00",
-      "title": "Bom Dia Brasil"
+      "desc": "Informações e reportagens de grande interesse para empreendedores, pequenos e médios empresários.",
+      "start_date": "2027-01-02T07:50:00-03:00",
+      "title": "Pequenas Empresas & Grandes Negócios"
     },
     {
-      "desc": "O programa é uma mistura de jornalismo, informação, humor e música. Com a participação de comentaristas, jornalistas e convidados especiais, os assuntos são abordados em um formato de bate-papo.",
-      "start_date": "2027-01-01T09:30:00-03:00",
-      "title": "Encontro com Patrícia Poeta"
+      "desc": "Uma atração democrática, que aborda as diversas áreas da cultura gaúcha e apresenta quadros de turismo, gastronomia e informações do agronegócio.",
+      "start_date": "2027-01-02T08:30:00-03:00",
+      "title": "Galpão Crioulo"
     },
     {
-      "desc": "Com ótimo humor e dinamismo, Ana Maria Braga fala de culinária, artesanato, saúde, comportamento e muitos outros assuntos do dia a dia.",
-      "start_date": "2027-01-01T10:35:00-03:00",
-      "title": "Mais Você"
+      "desc": "A equipe do programa discute e comenta assuntos que são comuns a todas as famílias. O que está sendo falado na imprensa, o que se fala nas ruas e, é claro, dentro de casa.",
+      "start_date": "2027-01-02T09:00:00-03:00",
+      "title": "É de Casa"
     },
     {
       "desc": "As últimas notícias, prestação de serviço, campanhas comunitárias e informações necessárias para o dia a dia dos gaúchos, como trânsito e previsão do tempo no estado.",
-      "start_date": "2027-01-01T11:45:00-03:00",
+      "start_date": "2027-01-02T11:45:00-03:00",
       "title": "Jornal do Almoço"
     },
     {
       "desc": "As últimas notícias dos principais eventos do mundo esportivo, com foco nos times do estado.",
-      "start_date": "2027-01-01T13:00:00-03:00",
+      "start_date": "2027-01-02T13:00:00-03:00",
       "title": "Globo Esporte RS"
     },
     {
       "desc": "As principais notícias do dia a dia e temas de interesse geral no Brasil e no mundo, além de reportagens e séries especiais.",
-      "start_date": "2027-01-01T13:25:00-03:00",
+      "start_date": "2027-01-02T13:25:00-03:00",
       "title": "Jornal Hoje"
     },
     {
       "desc": "Em Asa Branca, moradores vivem em função dos supostos milagres de Roque Santeiro, que teria morrido como mártir. O falso santo, porém, reaparece em carne e osso 17 anos depois, ameaçando o poder e a riqueza das autoridades locais.",
-      "start_date": "2027-01-01T14:45:00-03:00",
+      "start_date": "2027-01-02T14:10:00-03:00",
       "title": "Roque Santeiro - Edição Especial"
     },
     {
-      "desc": "Kevin Carson ganha 370 milhões de dólares na loteria e tenta manter segredo a respeito. No entanto, as notícias se espalham rápido e Kevin precisa sobreviver ao fim de semana com os vizinhos gananciosos que sabem que ele tem o bilhete premiado.",
-      "start_date": "2027-01-01T15:40:00-03:00",
-      "title": "Bilhete de Loteria"
+      "desc": "De uma forma leve e divertida, muito entretenimento e informação a partir de personagens inspiradores em assuntos como cultura, bem-estar, lazer, música, viagem, gastronomia e sustentabilidade.",
+      "start_date": "2027-01-02T14:40:00-03:00",
+      "title": "Baita Sábado"
     },
     {
-      "desc": "As principais notícias do dia no Rio Grande do Sul.",
-      "start_date": "2027-01-01T17:05:00-03:00",
-      "title": "Boletim RBS Notícias"
+      "desc": "Uma experiência que resgata o valor dos encontros. Porque existem momentos que não se medem pelo relógio, mas pelo estalo da lenha e pelo aroma da carne na brasa.",
+      "start_date": "2027-01-02T16:00:00-03:00",
+      "title": "Tempo Bueno"
     },
     {
-      "desc": "Maria da Paz é uma jovem humilde que vem de uma família de justiceiros profissionais e se apaixona por um membro do clã rival nos negócios, o advogado Amadeu. A violência e a sede por vingança das famílias travam este grande amor.",
-      "start_date": "2027-01-01T17:15:00-03:00",
-      "title": "Vale a Pena Ver de Novo - A Dona do Pedaço"
+      "desc": "Marcos Mion traz alegria ao programa de auditório com quadros animados, desafios inéditos e atrações musicais especiais.",
+      "start_date": "2027-01-02T16:15:00-03:00",
+      "title": "Caldeirão com Mion"
     },
     {
       "desc": "Entre o interior do Nordeste e a metrópole de São Paulo, dois mundos aparentemente distantes se conectam em uma história sobre amor. Rosenda é uma mulher que desafia o destino para tentar reconstruir a família e reencontrar o próprio caminho.",
-      "start_date": "2027-01-01T18:25:00-03:00",
+      "start_date": "2027-01-02T18:40:00-03:00",
       "title": "Lá na Minha Terra"
     },
     {
       "desc": "Acompanhe os principais assuntos do dia, projetando também o que será manchete no dia seguinte. Falando sobre política, economia, consumo, serviço, esporte, polícia até comportamento e cultura.",
-      "start_date": "2027-01-01T19:10:00-03:00",
+      "start_date": "2027-01-02T19:25:00-03:00",
       "title": "RBS Notícias"
     },
     {
       "desc": "Bela, ginecologista e obstetra, perde a melhor amiga em acidente de carro e precisa enfrentar a dor do luto enquanto tenta cumprir a última promessa que lhe fez nos minutos finais de vida.",
-      "start_date": "2027-01-01T19:40:00-03:00",
+      "start_date": "2027-01-02T19:45:00-03:00",
       "title": "Por Você"
     },
     {
       "desc": "As principais notícias do Brasil e do mundo, tendo sempre em pauta atualidades, matérias de denúncia e investigação. O telejornal aborda política, economia, jornalismo internacional, esporte e a tradicional previsão do tempo.",
-      "start_date": "2027-01-01T20:30:00-03:00",
+      "start_date": "2027-01-02T20:30:00-03:00",
       "title": "Jornal Nacional"
     },
     {
       "desc": "Após ser demitida, Adriana tem sua casa destruída por uma enchente que também leva seu marido. Ainda sem entender como seguir, ela vai parar em um abrigo. Lá, Adriana cruza pela primeira vez com o caminho de Pedro.",
-      "start_date": "2027-01-01T21:20:00-03:00",
+      "start_date": "2027-01-02T21:20:00-03:00",
       "title": "Quem Ama Cuida"
     },
     {
-      "desc": "A Rainha Ramonda, Shuri, M'Baku, Okoye e Dora Milaje lutam para proteger sua nação de potências mundiais após a morte do rei T'Challa.",
-      "start_date": "2027-01-01T22:25:00-03:00",
-      "title": "Pantera Negra - Wakanda para Sempre"
+      "desc": "Serginho Groisman promove debates sobre temas relevantes com a participação da plateia, artistas e personalidades de diferentes áreas.",
+      "start_date": "2027-01-02T22:25:00-03:00",
+      "title": "Altas Horas"
     }
   ],
-  "start_date": "2027-01-01"
+  "start_date": "2027-01-02"
 }
